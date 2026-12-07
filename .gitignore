@@ -37,3 +37,10 @@ ENV/
 Thumbs.db
 .vscode/
 .idea/
+
+# Generated outputs & local training artifacts (not source)
+checkpoints_gpu_v2/
+separated_outputs/
+enhanced_outputs/
+outputs/
+diarized_dialogue.srt

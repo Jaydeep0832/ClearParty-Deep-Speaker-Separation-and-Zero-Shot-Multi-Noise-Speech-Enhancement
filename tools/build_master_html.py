@@ -56,9 +56,9 @@ def generate_dashboard():
 
         noise_badges = "".join([f'<span class="noise-pill">{n.strip()}</span>' for n in desc.split(' + ')])
 
-        clean_path = f"audio/tests/test_{tid:02d}_clean.wav"
-        mix_path = f"audio/tests/test_{tid:02d}_mixture_{k_noises}noises.wav"
-        enh_path = f"audio/tests/test_{tid:02d}_mossformer_enhanced.wav"
+        clean_path = f"speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_{tid:02d}_clean.wav"
+        mix_path = f"speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_{tid:02d}_mixture_{k_noises}noises.wav"
+        enh_path = f"speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_{tid:02d}_mossformer_enhanced.wav"
 
         row = f"""
         <tr data-tier="{tier}" data-noises="{k_noises}" data-snr="{snr}">
@@ -1559,19 +1559,19 @@ class DepthwiseSeparableConv1d(nn.Module):
             <span class="section-tag">Libri2Mix Pair</span>
           </div>
           <div style="display:flex; flex-direction:column; gap:0.4rem;">
-            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('audio/separation/Input Mixture (Both speakers talking).wav', 'Speaker Separation • Input Mixture (Sample 1)', 'Superimposed Mixture')">
+            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('speaker_separation/samples/Input Mixture (Both speakers talking).wav', 'Speaker Separation • Input Mixture (Sample 1)', 'Superimposed Mixture')">
               &#9658; Play Input Mixture (Both Talkers)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/True Speaker 1 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 1', 'Clean Ground Truth')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/True Speaker 1 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 1', 'Clean Ground Truth')">
               &#9658; True Speaker 1 (Clean Reference)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/True Speaker 2 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 2', 'Clean Ground Truth')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/True Speaker 2 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 2', 'Clean Ground Truth')">
               &#9658; True Speaker 2 (Clean Reference)
             </button>
-            <button class="btn-play-audio" style="background:#475569;" onclick="playAudioRow('audio/separation/Raw Conv-TasNet Output (Has the synthetic metallic buzz).wav', 'Raw Conv-TasNet (Demonstrates Metallic Buzz)', 'Raw Model Output')">
+            <button class="btn-play-audio" style="background:#475569;" onclick="playAudioRow('speaker_separation/samples/Raw Conv-TasNet Output (Has the synthetic metallic buzz).wav', 'Raw Conv-TasNet (Demonstrates Metallic Buzz)', 'Raw Model Output')">
               &#9658; Raw Conv-TasNet (Shows Metallic Buzz)
             </button>
-            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('audio/separation/Natural Wiener-Reconstructed Speaker 1 (Natural human voice).wav', 'Wiener-Restored Natural Speaker 1', 'Restored Natural Human Voice')">
+            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('speaker_separation/samples/Natural Wiener-Reconstructed Speaker 1 (Natural human voice).wav', 'Wiener-Restored Natural Speaker 1', 'Restored Natural Human Voice')">
               &#9658; Natural Wiener Restored Speaker 1 (Natural Voice)
             </button>
           </div>
@@ -1584,16 +1584,16 @@ class DepthwiseSeparableConv1d(nn.Module):
             <span class="section-tag green">Restored Voice</span>
           </div>
           <div style="display:flex; flex-direction:column; gap:0.4rem;">
-            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('audio/separation/Input Mixture (Two overlapping speakers).wav', 'Speaker Separation • Input Mixture (Sample 2)', 'Superimposed Mixture')">
+            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('speaker_separation/samples/Input Mixture (Two overlapping speakers).wav', 'Speaker Separation • Input Mixture (Sample 2)', 'Superimposed Mixture')">
               &#9658; Play Input Mixture (Overlapping)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/Separated Speaker 1 (Model Output).wav', 'Speaker Separation • Separated Speaker 1', 'Separated Output')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/Separated Speaker 1 (Model Output).wav', 'Speaker Separation • Separated Speaker 1', 'Separated Output')">
               &#9658; Separated Speaker 1 (Isolated Stream)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/Separated Speaker 2 (Model Output).wav', 'Speaker Separation • Separated Speaker 2', 'Separated Output')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/Separated Speaker 2 (Model Output).wav', 'Speaker Separation • Separated Speaker 2', 'Separated Output')">
               &#9658; Separated Speaker 2 (Isolated Stream)
             </button>
-            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('audio/separation/Natural Wiener-Reconstructed Speaker 2.wav', 'Wiener-Restored Natural Speaker 2', 'Restored Natural Human Voice')">
+            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('speaker_separation/samples/Natural Wiener-Reconstructed Speaker 2.wav', 'Wiener-Restored Natural Speaker 2', 'Restored Natural Human Voice')">
               &#9658; Natural Wiener Restored Speaker 2
             </button>
           </div>

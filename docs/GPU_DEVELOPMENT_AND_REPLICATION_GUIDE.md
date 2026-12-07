@@ -1,5 +1,8 @@
 # ClearParty: Complete GPU Development, Fine-Tuning & Deployment Guide (8 GB VRAM)
 
+> **Note (current codebase):** this guide was written during development. `webapp_v2.py` described below was merged into the FastAPI + React app (`api_server.py`, launched with `run_react_app.sh`); `webapp.py` remains as the Streamlit alternative. See the top-level README for the current layout.
+
+
 > **Target Environment:** Dedicated workstation or laptop equipped with an **8 GB NVIDIA GPU** (e.g., RTX 3070, RTX 4060, RTX 3060-Ti, RTX 2070, RTX 2080).  
 > **Project Scope:** Deep Audio Signal Processing for the Cocktail Party Problem — Monaural Speaker Separation, Compound Multi-Noise Speech Enhancement, 5-Minute Continuous Audio Engine, Automatic Task Classification, and Diarized Whisper Speech-to-Text (ASR).  
 > **Source Repository:** `D:\cocktail_party_project` (or your cloned repository root).
