@@ -12,7 +12,7 @@ speech_enhancement/checkpoints/MossFormer_GAN_SE_16K/
 *.zip
 *.tar
 *.tar.gz
-data/
+/data/
 Libri2Mix/
 LibriSpeech/
 noizeus/
@@ -42,5 +42,10 @@ Thumbs.db
 checkpoints_gpu_v2/
 separated_outputs/
 enhanced_outputs/
-outputs/
+/outputs/
 diarized_dialogue.srt
+evaluation/results/_server.log
+
+# Demo package: large pretrained weights are downloaded by demo/download_models.py (GitHub 100 MB limit)
+demo/models/pretrained/
+demo/.venv/

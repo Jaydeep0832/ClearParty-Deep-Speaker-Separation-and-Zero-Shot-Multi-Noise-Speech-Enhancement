@@ -11,6 +11,27 @@
 
 ---
 
+## 🚀 v3 – LoRA fine-tuned SOTA models, evaluation and CPU demo (this branch)
+
+| Folder | Contents |
+|---|---|
+| `docs/LITERATURE_REVIEW.md` | literature review of separation / enhancement networks (verified references) |
+| `evaluation/` | audit of the v1 project with measured metrics (`EVALUATION_REPORT.md`) |
+| `finetune/` | LoRA fine-tuning of MossFormer2-SS-16K and MossFormerGAN-SE-16K, results in `finetune/README.md`, adapters in `finetune/checkpoints/` |
+| `demo/` | CPU presentation demo: one-click `run_demo.bat`, 10 test files, pre-computed outputs and HTML report |
+
+Measured on unseen speakers / held-out noise:
+
+| Task | v1 (Conv-TasNet) | Pretrained | **v3 fine-tuned** |
+|---|---|---|---|
+| Separation – SI-SDRi / PESQ-WB / STOI | 9.4 dB / 1.71 / 0.885 | 19.9 dB / 3.08 / 0.971 | **20.4 dB / 3.24 / 0.972** |
+| Enhancement, VoiceBank-DEMAND – PESQ-WB / PESQ-NB / STOI | 1.32 / 1.70 / 0.789 | 3.35 / 3.96 / 0.957 | **3.40 / 4.03 / 0.958** |
+| Enhancement, 3–4 simultaneous noises – PESQ-WB / STOI | 1.21 / 0.750 | 2.77 / 0.950 | **2.87 / 0.951** |
+
+The v1 figures in the tables below were not reproduced by this evaluation (see `evaluation/EVALUATION_REPORT.md`).
+
+---
+
 ## 🎯 Problems This Project Solves
 
 In everyday acoustic environments, human speech is rarely captured in isolation. ClearParty addresses **three fundamental acoustic challenges** using a single monaural microphone ($1 \text{ sensor} \ll N \text{ sources}$):
