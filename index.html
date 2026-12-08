@@ -1441,19 +1441,19 @@ class DepthwiseSeparableConv1d(nn.Module):
             <span class="section-tag">Libri2Mix Pair</span>
           </div>
           <div style="display:flex; flex-direction:column; gap:0.4rem;">
-            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('audio/separation/Input Mixture (Both speakers talking).wav', 'Speaker Separation • Input Mixture (Sample 1)', 'Superimposed Mixture')">
+            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('speaker_separation/samples/Input Mixture (Both speakers talking).wav', 'Speaker Separation • Input Mixture (Sample 1)', 'Superimposed Mixture')">
               &#9658; Play Input Mixture (Both Talkers)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/True Speaker 1 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 1', 'Clean Ground Truth')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/True Speaker 1 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 1', 'Clean Ground Truth')">
               &#9658; True Speaker 1 (Clean Reference)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/True Speaker 2 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 2', 'Clean Ground Truth')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/True Speaker 2 (Clean Reference).wav', 'Speaker Separation • Ground Truth Speaker 2', 'Clean Ground Truth')">
               &#9658; True Speaker 2 (Clean Reference)
             </button>
-            <button class="btn-play-audio" style="background:#475569;" onclick="playAudioRow('audio/separation/Raw Conv-TasNet Output (Has the synthetic metallic buzz).wav', 'Raw Conv-TasNet (Demonstrates Metallic Buzz)', 'Raw Model Output')">
+            <button class="btn-play-audio" style="background:#475569;" onclick="playAudioRow('speaker_separation/samples/Raw Conv-TasNet Output (Has the synthetic metallic buzz).wav', 'Raw Conv-TasNet (Demonstrates Metallic Buzz)', 'Raw Model Output')">
               &#9658; Raw Conv-TasNet (Shows Metallic Buzz)
             </button>
-            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('audio/separation/Natural Wiener-Reconstructed Speaker 1 (Natural human voice).wav', 'Wiener-Restored Natural Speaker 1', 'Restored Natural Human Voice')">
+            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('speaker_separation/samples/Natural Wiener-Reconstructed Speaker 1 (Natural human voice).wav', 'Wiener-Restored Natural Speaker 1', 'Restored Natural Human Voice')">
               &#9658; Natural Wiener Restored Speaker 1 (Natural Voice)
             </button>
           </div>
@@ -1466,16 +1466,16 @@ class DepthwiseSeparableConv1d(nn.Module):
             <span class="section-tag green">Restored Voice</span>
           </div>
           <div style="display:flex; flex-direction:column; gap:0.4rem;">
-            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('audio/separation/Input Mixture (Two overlapping speakers).wav', 'Speaker Separation • Input Mixture (Sample 2)', 'Superimposed Mixture')">
+            <button class="btn-play-audio btn-play-mix" onclick="playAudioRow('speaker_separation/samples/Input Mixture (Two overlapping speakers).wav', 'Speaker Separation • Input Mixture (Sample 2)', 'Superimposed Mixture')">
               &#9658; Play Input Mixture (Overlapping)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/Separated Speaker 1 (Model Output).wav', 'Speaker Separation • Separated Speaker 1', 'Separated Output')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/Separated Speaker 1 (Model Output).wav', 'Speaker Separation • Separated Speaker 1', 'Separated Output')">
               &#9658; Separated Speaker 1 (Isolated Stream)
             </button>
-            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('audio/separation/Separated Speaker 2 (Model Output).wav', 'Speaker Separation • Separated Speaker 2', 'Separated Output')">
+            <button class="btn-play-audio btn-play-clean" onclick="playAudioRow('speaker_separation/samples/Separated Speaker 2 (Model Output).wav', 'Speaker Separation • Separated Speaker 2', 'Separated Output')">
               &#9658; Separated Speaker 2 (Isolated Stream)
             </button>
-            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('audio/separation/Natural Wiener-Reconstructed Speaker 2.wav', 'Wiener-Restored Natural Speaker 2', 'Restored Natural Human Voice')">
+            <button class="btn-play-audio" style="background:var(--c-success);" onclick="playAudioRow('speaker_separation/samples/Natural Wiener-Reconstructed Speaker 2.wav', 'Wiener-Restored Natural Speaker 2', 'Restored Natural Human Voice')">
               &#9658; Natural Wiener Restored Speaker 2
             </button>
           </div>
@@ -1569,9 +1569,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_01_clean.wav', 'Test #01 &bull; Clean Reference (sp25.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_01_mixture_3noises.wav', 'Test #01 &bull; 3-Noise Mixture (0.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_01_mossformer_enhanced.wav', 'Test #01 &bull; MossFormerGAN SOTA Output (+9.06 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_01_clean.wav', 'Test #01 &bull; Clean Reference (sp25.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_01_mixture_3noises.wav', 'Test #01 &bull; 3-Noise Mixture (0.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_01_mossformer_enhanced.wav', 'Test #01 &bull; MossFormerGAN SOTA Output (+9.06 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1615,9 +1615,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_02_clean.wav', 'Test #02 &bull; Clean Reference (sp26.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_02_mixture_4noises.wav', 'Test #02 &bull; 4-Noise Mixture (1.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_02_mossformer_enhanced.wav', 'Test #02 &bull; MossFormerGAN SOTA Output (+8.73 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_02_clean.wav', 'Test #02 &bull; Clean Reference (sp26.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_02_mixture_4noises.wav', 'Test #02 &bull; 4-Noise Mixture (1.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_02_mossformer_enhanced.wav', 'Test #02 &bull; MossFormerGAN SOTA Output (+8.73 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1661,9 +1661,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_03_clean.wav', 'Test #03 &bull; Clean Reference (sp27.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_03_mixture_3noises.wav', 'Test #03 &bull; 3-Noise Mixture (2.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_03_mossformer_enhanced.wav', 'Test #03 &bull; MossFormerGAN SOTA Output (+9.82 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_03_clean.wav', 'Test #03 &bull; Clean Reference (sp27.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_03_mixture_3noises.wav', 'Test #03 &bull; 3-Noise Mixture (2.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_03_mossformer_enhanced.wav', 'Test #03 &bull; MossFormerGAN SOTA Output (+9.82 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1707,9 +1707,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_04_clean.wav', 'Test #04 &bull; Clean Reference (sp28.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_04_mixture_4noises.wav', 'Test #04 &bull; 4-Noise Mixture (2.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_04_mossformer_enhanced.wav', 'Test #04 &bull; MossFormerGAN SOTA Output (+9.58 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_04_clean.wav', 'Test #04 &bull; Clean Reference (sp28.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_04_mixture_4noises.wav', 'Test #04 &bull; 4-Noise Mixture (2.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_04_mossformer_enhanced.wav', 'Test #04 &bull; MossFormerGAN SOTA Output (+9.58 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1753,9 +1753,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_05_clean.wav', 'Test #05 &bull; Clean Reference (sp29.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_05_mixture_3noises.wav', 'Test #05 &bull; 3-Noise Mixture (0.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_05_mossformer_enhanced.wav', 'Test #05 &bull; MossFormerGAN SOTA Output (+8.66 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_05_clean.wav', 'Test #05 &bull; Clean Reference (sp29.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_05_mixture_3noises.wav', 'Test #05 &bull; 3-Noise Mixture (0.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_05_mossformer_enhanced.wav', 'Test #05 &bull; MossFormerGAN SOTA Output (+8.66 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1799,9 +1799,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_06_clean.wav', 'Test #06 &bull; Clean Reference (sp30.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_06_mixture_4noises.wav', 'Test #06 &bull; 4-Noise Mixture (3.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_06_mossformer_enhanced.wav', 'Test #06 &bull; MossFormerGAN SOTA Output (+9.42 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_06_clean.wav', 'Test #06 &bull; Clean Reference (sp30.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_06_mixture_4noises.wav', 'Test #06 &bull; 4-Noise Mixture (3.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_06_mossformer_enhanced.wav', 'Test #06 &bull; MossFormerGAN SOTA Output (+9.42 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1845,9 +1845,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_07_clean.wav', 'Test #07 &bull; Clean Reference (sp01.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_07_mixture_3noises.wav', 'Test #07 &bull; 3-Noise Mixture (3.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_07_mossformer_enhanced.wav', 'Test #07 &bull; MossFormerGAN SOTA Output (+9.39 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_07_clean.wav', 'Test #07 &bull; Clean Reference (sp01.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_07_mixture_3noises.wav', 'Test #07 &bull; 3-Noise Mixture (3.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_07_mossformer_enhanced.wav', 'Test #07 &bull; MossFormerGAN SOTA Output (+9.39 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1891,9 +1891,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_08_clean.wav', 'Test #08 &bull; Clean Reference (sp02.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_08_mixture_4noises.wav', 'Test #08 &bull; 4-Noise Mixture (4.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_08_mossformer_enhanced.wav', 'Test #08 &bull; MossFormerGAN SOTA Output (+9.71 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_08_clean.wav', 'Test #08 &bull; Clean Reference (sp02.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_08_mixture_4noises.wav', 'Test #08 &bull; 4-Noise Mixture (4.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_08_mossformer_enhanced.wav', 'Test #08 &bull; MossFormerGAN SOTA Output (+9.71 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1937,9 +1937,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_09_clean.wav', 'Test #09 &bull; Clean Reference (sp03.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_09_mixture_3noises.wav', 'Test #09 &bull; 3-Noise Mixture (4.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_09_mossformer_enhanced.wav', 'Test #09 &bull; MossFormerGAN SOTA Output (+9.28 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_09_clean.wav', 'Test #09 &bull; Clean Reference (sp03.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_09_mixture_3noises.wav', 'Test #09 &bull; 3-Noise Mixture (4.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_09_mossformer_enhanced.wav', 'Test #09 &bull; MossFormerGAN SOTA Output (+9.28 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -1983,9 +1983,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_10_clean.wav', 'Test #10 &bull; Clean Reference (sp04.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_10_mixture_4noises.wav', 'Test #10 &bull; 4-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_10_mossformer_enhanced.wav', 'Test #10 &bull; MossFormerGAN SOTA Output (+9.03 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_10_clean.wav', 'Test #10 &bull; Clean Reference (sp04.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_10_mixture_4noises.wav', 'Test #10 &bull; 4-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_10_mossformer_enhanced.wav', 'Test #10 &bull; MossFormerGAN SOTA Output (+9.03 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2029,9 +2029,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_11_clean.wav', 'Test #11 &bull; Clean Reference (sp05.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_11_mixture_3noises.wav', 'Test #11 &bull; 3-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_11_mossformer_enhanced.wav', 'Test #11 &bull; MossFormerGAN SOTA Output (+10.72 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_11_clean.wav', 'Test #11 &bull; Clean Reference (sp05.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_11_mixture_3noises.wav', 'Test #11 &bull; 3-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_11_mossformer_enhanced.wav', 'Test #11 &bull; MossFormerGAN SOTA Output (+10.72 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2075,9 +2075,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_12_clean.wav', 'Test #12 &bull; Clean Reference (sp06.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_12_mixture_4noises.wav', 'Test #12 &bull; 4-Noise Mixture (5.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_12_mossformer_enhanced.wav', 'Test #12 &bull; MossFormerGAN SOTA Output (+9.18 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_12_clean.wav', 'Test #12 &bull; Clean Reference (sp06.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_12_mixture_4noises.wav', 'Test #12 &bull; 4-Noise Mixture (5.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_12_mossformer_enhanced.wav', 'Test #12 &bull; MossFormerGAN SOTA Output (+9.18 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2121,9 +2121,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_13_clean.wav', 'Test #13 &bull; Clean Reference (sp07.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_13_mixture_3noises.wav', 'Test #13 &bull; 3-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_13_mossformer_enhanced.wav', 'Test #13 &bull; MossFormerGAN SOTA Output (+8.25 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_13_clean.wav', 'Test #13 &bull; Clean Reference (sp07.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_13_mixture_3noises.wav', 'Test #13 &bull; 3-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_13_mossformer_enhanced.wav', 'Test #13 &bull; MossFormerGAN SOTA Output (+8.25 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2167,9 +2167,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_14_clean.wav', 'Test #14 &bull; Clean Reference (sp08.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_14_mixture_4noises.wav', 'Test #14 &bull; 4-Noise Mixture (4.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_14_mossformer_enhanced.wav', 'Test #14 &bull; MossFormerGAN SOTA Output (+9.58 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_14_clean.wav', 'Test #14 &bull; Clean Reference (sp08.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_14_mixture_4noises.wav', 'Test #14 &bull; 4-Noise Mixture (4.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_14_mossformer_enhanced.wav', 'Test #14 &bull; MossFormerGAN SOTA Output (+9.58 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2213,9 +2213,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_15_clean.wav', 'Test #15 &bull; Clean Reference (sp09.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_15_mixture_3noises.wav', 'Test #15 &bull; 3-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_15_mossformer_enhanced.wav', 'Test #15 &bull; MossFormerGAN SOTA Output (+8.78 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_15_clean.wav', 'Test #15 &bull; Clean Reference (sp09.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_15_mixture_3noises.wav', 'Test #15 &bull; 3-Noise Mixture (5.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_15_mossformer_enhanced.wav', 'Test #15 &bull; MossFormerGAN SOTA Output (+8.78 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2259,9 +2259,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_16_clean.wav', 'Test #16 &bull; Clean Reference (sp10.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_16_mixture_4noises.wav', 'Test #16 &bull; 4-Noise Mixture (6.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_16_mossformer_enhanced.wav', 'Test #16 &bull; MossFormerGAN SOTA Output (+8.43 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_16_clean.wav', 'Test #16 &bull; Clean Reference (sp10.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_16_mixture_4noises.wav', 'Test #16 &bull; 4-Noise Mixture (6.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_16_mossformer_enhanced.wav', 'Test #16 &bull; MossFormerGAN SOTA Output (+8.43 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2305,9 +2305,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_17_clean.wav', 'Test #17 &bull; Clean Reference (sp11.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_17_mixture_3noises.wav', 'Test #17 &bull; 3-Noise Mixture (6.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_17_mossformer_enhanced.wav', 'Test #17 &bull; MossFormerGAN SOTA Output (+7.51 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_17_clean.wav', 'Test #17 &bull; Clean Reference (sp11.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_17_mixture_3noises.wav', 'Test #17 &bull; 3-Noise Mixture (6.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_17_mossformer_enhanced.wav', 'Test #17 &bull; MossFormerGAN SOTA Output (+7.51 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2351,9 +2351,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_18_clean.wav', 'Test #18 &bull; Clean Reference (sp12.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_18_mixture_4noises.wav', 'Test #18 &bull; 4-Noise Mixture (7.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_18_mossformer_enhanced.wav', 'Test #18 &bull; MossFormerGAN SOTA Output (+8.80 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_18_clean.wav', 'Test #18 &bull; Clean Reference (sp12.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_18_mixture_4noises.wav', 'Test #18 &bull; 4-Noise Mixture (7.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_18_mossformer_enhanced.wav', 'Test #18 &bull; MossFormerGAN SOTA Output (+8.80 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2397,9 +2397,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_19_clean.wav', 'Test #19 &bull; Clean Reference (sp13.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_19_mixture_3noises.wav', 'Test #19 &bull; 3-Noise Mixture (7.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_19_mossformer_enhanced.wav', 'Test #19 &bull; MossFormerGAN SOTA Output (+7.49 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_19_clean.wav', 'Test #19 &bull; Clean Reference (sp13.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_19_mixture_3noises.wav', 'Test #19 &bull; 3-Noise Mixture (7.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_19_mossformer_enhanced.wav', 'Test #19 &bull; MossFormerGAN SOTA Output (+7.49 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2443,9 +2443,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_20_clean.wav', 'Test #20 &bull; Clean Reference (sp14.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_20_mixture_4noises.wav', 'Test #20 &bull; 4-Noise Mixture (8.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_20_mossformer_enhanced.wav', 'Test #20 &bull; MossFormerGAN SOTA Output (+9.20 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_20_clean.wav', 'Test #20 &bull; Clean Reference (sp14.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_20_mixture_4noises.wav', 'Test #20 &bull; 4-Noise Mixture (8.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_20_mossformer_enhanced.wav', 'Test #20 &bull; MossFormerGAN SOTA Output (+9.20 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2489,9 +2489,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_21_clean.wav', 'Test #21 &bull; Clean Reference (sp15.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_21_mixture_3noises.wav', 'Test #21 &bull; 3-Noise Mixture (8.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_21_mossformer_enhanced.wav', 'Test #21 &bull; MossFormerGAN SOTA Output (+8.28 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_21_clean.wav', 'Test #21 &bull; Clean Reference (sp15.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_21_mixture_3noises.wav', 'Test #21 &bull; 3-Noise Mixture (8.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_21_mossformer_enhanced.wav', 'Test #21 &bull; MossFormerGAN SOTA Output (+8.28 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2535,9 +2535,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_22_clean.wav', 'Test #22 &bull; Clean Reference (sp16.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_22_mixture_4noises.wav', 'Test #22 &bull; 4-Noise Mixture (9.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_22_mossformer_enhanced.wav', 'Test #22 &bull; MossFormerGAN SOTA Output (+9.68 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_22_clean.wav', 'Test #22 &bull; Clean Reference (sp16.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_22_mixture_4noises.wav', 'Test #22 &bull; 4-Noise Mixture (9.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_22_mossformer_enhanced.wav', 'Test #22 &bull; MossFormerGAN SOTA Output (+9.68 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2581,9 +2581,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_23_clean.wav', 'Test #23 &bull; Clean Reference (sp17.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_23_mixture_3noises.wav', 'Test #23 &bull; 3-Noise Mixture (9.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_23_mossformer_enhanced.wav', 'Test #23 &bull; MossFormerGAN SOTA Output (+7.28 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_23_clean.wav', 'Test #23 &bull; Clean Reference (sp17.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_23_mixture_3noises.wav', 'Test #23 &bull; 3-Noise Mixture (9.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_23_mossformer_enhanced.wav', 'Test #23 &bull; MossFormerGAN SOTA Output (+7.28 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2627,9 +2627,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_24_clean.wav', 'Test #24 &bull; Clean Reference (sp18.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_24_mixture_4noises.wav', 'Test #24 &bull; 4-Noise Mixture (10.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_24_mossformer_enhanced.wav', 'Test #24 &bull; MossFormerGAN SOTA Output (+8.40 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_24_clean.wav', 'Test #24 &bull; Clean Reference (sp18.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_24_mixture_4noises.wav', 'Test #24 &bull; 4-Noise Mixture (10.0 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_24_mossformer_enhanced.wav', 'Test #24 &bull; MossFormerGAN SOTA Output (+8.40 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>
@@ -2673,9 +2673,9 @@ class DepthwiseSeparableConv1d(nn.Module):
           <td><span class="badge-pass">PASS</span></td>
           <td>
             <div class="table-audio-btns">
-              <button class="t-btn t-btn-clean" onclick="playAudioRow('audio/tests/test_25_clean.wav', 'Test #25 &bull; Clean Reference (sp19.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
-              <button class="t-btn t-btn-mix" onclick="playAudioRow('audio/tests/test_25_mixture_4noises.wav', 'Test #25 &bull; 4-Noise Mixture (7.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
-              <button class="t-btn t-btn-sota" onclick="playAudioRow('audio/tests/test_25_mossformer_enhanced.wav', 'Test #25 &bull; MossFormerGAN SOTA Output (+10.45 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
+              <button class="t-btn t-btn-clean" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_25_clean.wav', 'Test #25 &bull; Clean Reference (sp19.wav)', 'Clean Speech')" title="Play Clean Ground Truth">&#9658; Clean</button>
+              <button class="t-btn t-btn-mix" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_25_mixture_4noises.wav', 'Test #25 &bull; 4-Noise Mixture (7.5 dB SNR)', 'Multi-Noise Mixture')" title="Play Compound Mixture">&#9658; Mix</button>
+              <button class="t-btn t-btn-sota" onclick="playAudioRow('speech_enhancement/results/25_tests_mossformer_enhancement/audio/test_25_mossformer_enhanced.wav', 'Test #25 &bull; MossFormerGAN SOTA Output (+10.45 dB SI-SDR)', 'SOTA Enhanced')" title="Play MossFormer Enhanced">&#9658; SOTA</button>
             </div>
           </td>
         </tr>

@@ -1,0 +1,211 @@
+{
+  "real_denoiser_25_tests": {
+    "in": {
+      "SI-SDR": 5.206902931549288,
+      "SI-SDR_gain": 0.0,
+      "SI-SDR_gain_std": 0.0,
+      "PESQ": 1.6061740016937256,
+      "PESQ_gain": 0.0,
+      "STOI": 0.778653664232476,
+      "STOI_gain": 0.0,
+      "error_energy_reduction_pct": 2.4270950582661044e-08,
+      "tests_improved_sisdr": 0
+    },
+    "denoiser_raw": {
+      "SI-SDR": 10.42718803151045,
+      "SI-SDR_gain": 5.220285099961163,
+      "SI-SDR_gain_std": 1.0277228187466392,
+      "PESQ": 1.8929387140274048,
+      "PESQ_gain": 0.2867647123336792,
+      "STOI": 0.8179115080158417,
+      "STOI_gain": 0.03925784378336567,
+      "error_energy_reduction_pct": 0.0,
+      "tests_improved_sisdr": 25
+    },
+    "denoiser_wiener": {
+      "SI-SDR": 10.009582391225074,
+      "SI-SDR_gain": 4.802679459675786,
+      "SI-SDR_gain_std": 0.7809122707520919,
+      "PESQ": 1.8152196502685547,
+      "PESQ_gain": 0.2090456485748291,
+      "STOI": 0.826087306456178,
+      "STOI_gain": 0.04743364222370187,
+      "error_energy_reduction_pct": 5.001255917257858,
+      "tests_improved_sisdr": 25
+    },
+    "mossformer": {
+      "SI-SDR": 14.195408073632542,
+      "SI-SDR_gain": 8.988505142083254,
+      "SI-SDR_gain_std": 0.8502877569313535,
+      "PESQ": 2.7903886795043946,
+      "PESQ_gain": 1.184214677810669,
+      "STOI": 0.920107542506575,
+      "STOI_gain": 0.1414538782740989,
+      "error_energy_reduction_pct": 87.1833590373295,
+      "tests_improved_sisdr": 25
+    }
+  },
+  "real_denoiser_by_noise_count": {
+    "in_sisdr": {
+      "3": 4.75,
+      "4": 5.62
+    },
+    "denoiser_raw_sisdr": {
+      "3": 9.72,
+      "4": 11.08
+    },
+    "denoiser_wiener_sisdr": {
+      "3": 9.34,
+      "4": 10.62
+    },
+    "mossformer_sisdr": {
+      "3": 13.46,
+      "4": 14.87
+    }
+  },
+  "real_denoiser_bundled_sample": {
+    "input": {
+      "sisdr": 3.7312238788519125,
+      "pesq": 1.7782715559005737,
+      "stoi": 0.660004210712878
+    },
+    "denoiser_raw": {
+      "sisdr": 7.386726279228652,
+      "pesq": 1.7765252590179443,
+      "stoi": 0.697459492812458
+    },
+    "denoiser_wiener": {
+      "sisdr": 7.8931312270161165,
+      "pesq": 1.8051382303237915,
+      "stoi": 0.6941287612358038
+    }
+  },
+  "conversation_overlap_aware": {
+    "both_active": {
+      "n_windows_4s": 18,
+      "sisdr_mean": 7.390845932204974,
+      "sisdri_mean": 7.504121783046281,
+      "stoi_mean": 0.9225931843072261
+    },
+    "single_active": {
+      "n_windows_4s": 23,
+      "sisdr_mean": -33.13794161802652,
+      "sisdri_mean": -31.98282361967203,
+      "stoi_mean": 0.43666545778930965
+    }
+  },
+  "api_end_to_end": {
+    "system_status": {
+      "cuda_available": true,
+      "device_name": "NVIDIA TITAN Xp",
+      "vram_total_gb": 12.77,
+      "vram_used_gb": 0.03,
+      "models_cached": {
+        "separation": true,
+        "enhancement": true,
+        "whisper": false
+      }
+    },
+    "n_samples": 4,
+    "process_sep_mode_SEPARATION_noASR": {
+      "task_executed": "SEPARATION",
+      "duration_seconds": 4.0,
+      "latency": {
+        "total_seconds": 0.198,
+        "neural_gpu_seconds": 0.195,
+        "real_time_factor": 0.05,
+        "gpu_speedup": "20.5x Real-Time"
+      },
+      "asr_error": null,
+      "detail": null,
+      "raw": null,
+      "err": null,
+      "classifier": null,
+      "n_dialogue_events": 0,
+      "output_keys": [
+        "speaker1_url",
+        "speaker2_url"
+      ]
+    },
+    "process_enh_mode_ENHANCEMENT_noASR": {
+      "task_executed": "ENHANCEMENT",
+      "duration_seconds": 2.93,
+      "latency": {
+        "total_seconds": 0.056,
+        "neural_gpu_seconds": 0.054,
+        "real_time_factor": 0.019,
+        "gpu_speedup": "54.8x Real-Time"
+      },
+      "asr_error": null,
+      "detail": null,
+      "raw": null,
+      "err": null,
+      "classifier": null,
+      "n_dialogue_events": 0,
+      "output_keys": [
+        "enhanced_url"
+      ]
+    },
+    "process_enh_AUTO_noASR": {
+      "task_executed": "SEPARATION",
+      "duration_seconds": 2.93,
+      "latency": {
+        "total_seconds": 1.019,
+        "neural_gpu_seconds": 0.066,
+        "real_time_factor": 0.348,
+        "gpu_speedup": "44.3x Real-Time"
+      },
+      "asr_error": null,
+      "detail": null,
+      "raw": null,
+      "err": null,
+      "classifier": "SEPARATION",
+      "n_dialogue_events": 0,
+      "output_keys": [
+        "speaker1_url",
+        "speaker2_url"
+      ]
+    },
+    "process_sep_with_ASR": {
+      "task_executed": "SEPARATION",
+      "duration_seconds": 4.0,
+      "latency": {
+        "total_seconds": 18.937,
+        "neural_gpu_seconds": 0.096,
+        "real_time_factor": 4.734,
+        "gpu_speedup": "41.6x Real-Time"
+      },
+      "asr_error": "<urlopen error [Errno 104] Connection reset by peer>",
+      "detail": null,
+      "raw": null,
+      "err": null,
+      "classifier": null,
+      "n_dialogue_events": 0,
+      "output_keys": [
+        "speaker1_url",
+        "speaker2_url"
+      ]
+    },
+    "upload_3min_SEPARATION_noASR": {
+      "task_executed": "SEPARATION",
+      "duration_seconds": 167.66,
+      "latency": {
+        "total_seconds": 2.848,
+        "neural_gpu_seconds": 2.827,
+        "real_time_factor": 0.017,
+        "gpu_speedup": "59.3x Real-Time"
+      },
+      "asr_error": null,
+      "detail": null,
+      "raw": null,
+      "err": null,
+      "classifier": null,
+      "n_dialogue_events": 0,
+      "output_keys": [
+        "speaker1_url",
+        "speaker2_url"
+      ]
+    },
+    "frontend_root_http": "200"
+  }
+}

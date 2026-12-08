@@ -241,7 +241,7 @@ def list_demo_samples():
     # Enhancement samples
     e_dir = os.path.join(ENH_DIR, "benchmark_25_tests", "audio")
     if not os.path.exists(e_dir):
-        e_dir = os.path.join(BASE_DIR, "audio", "tests")
+        e_dir = os.path.join(ENH_DIR, "results", "25_tests_mossformer_enhancement", "audio")
     if os.path.exists(e_dir):
         for f in sorted(os.listdir(e_dir))[:5]:
             if "mixture" in f and f.endswith(".wav"):

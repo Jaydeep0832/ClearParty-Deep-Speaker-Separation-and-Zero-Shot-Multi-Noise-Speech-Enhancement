@@ -1,0 +1,4 @@
+# Optional: official ITU-T P.862 PESQ for *live* re-computation of PESQ.
+# The 'pesq' package is source-only; on Windows it needs "Microsoft C++ Build Tools".
+# If it fails to install the demo still runs; the report keeps the pre-computed PESQ values.
+pesq==0.0.4

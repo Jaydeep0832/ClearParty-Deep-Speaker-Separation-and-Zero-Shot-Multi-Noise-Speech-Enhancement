@@ -1,0 +1,368 @@
+{
+  "device": "cuda",
+  "gpu": "NVIDIA TITAN Xp",
+  "torch": "2.5.1+cu121",
+  "checkpoints": {
+    "separation_tasnet_v2_epoch50": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "n_params": 3396144,
+      "epoch": 50,
+      "val_sisdr": 11.787015476226806,
+      "ckpt_top_keys": [
+        "epoch",
+        "model_state_dict",
+        "optimizer_state_dict",
+        "val_sisdr"
+      ]
+    },
+    "enhancement_denoiser_best": {
+      "missing_keys": 222,
+      "unexpected_keys": 222,
+      "n_params": 3330608,
+      "epoch": 16,
+      "val_sisdr": 9.079967498779297,
+      "ckpt_top_keys": [
+        "epoch",
+        "model_state_dict",
+        "optimizer_state_dict",
+        "val_sisdr",
+        "train_sisdr"
+      ]
+    },
+    "separation_gpu_v2_epoch05": {
+      "missing_keys": 0,
+      "unexpected_keys": 0,
+      "n_params": 3396144,
+      "epoch": 5,
+      "val_sisdr": null,
+      "ckpt_top_keys": [
+        "epoch",
+        "model_state_dict",
+        "optimizer_state_dict",
+        "loss"
+      ]
+    }
+  },
+  "conversation": {
+    "duration_s": 167.66225,
+    "mixture_vs_sum_of_refs_sisdr_db": 78.56421116791351
+  },
+  "long_audio_engine_cli": {
+    "global_pit_sisdr_db": 0.08861404716236532,
+    "rtf": 0.0147162269869897,
+    "delta_vs_api_core_db": -1.3506086564918363e-05
+  },
+  "enhancement_summary": {
+    "MossFormerGAN_SE_16K (stored outputs)": {
+      "SI-SDR_out": 14.195408073632542,
+      "SI-SDR_gain": 8.988505142083254,
+      "SI-SDR_gain_std": 0.8502877569313535,
+      "PESQ_out": 2.7903886795043946,
+      "PESQ_gain": 1.184214677810669,
+      "STOI_out": 0.920107542506575,
+      "STOI_gain": 0.1414538782740989,
+      "error_energy_reduction_pct": 87.1833590373295,
+      "tests_with_SI-SDR_gain>0": 25
+    },
+    "Conv-TasNet denoiser + Wiener (live, repo checkpoint)": {
+      "SI-SDR_out": -7.386344555081309,
+      "SI-SDR_gain": -12.593247486630595,
+      "SI-SDR_gain_std": 2.0259530538628314,
+      "PESQ_out": 1.1927335596084594,
+      "PESQ_gain": -0.4134404420852661,
+      "STOI_out": 0.5420314409575689,
+      "STOI_gain": -0.23662222327490703,
+      "error_energy_reduction_pct": 0.6179152115659243,
+      "tests_with_SI-SDR_gain>0": 0
+    },
+    "Conv-TasNet denoiser raw (live)": {
+      "SI-SDR_out": -31.927444311450653,
+      "SI-SDR_gain": -37.13434724299994,
+      "SI-SDR_gain_std": 11.875044574909202,
+      "PESQ_out": 1.177692584991455,
+      "PESQ_gain": -0.4284814167022705,
+      "STOI_out": 0.5464130044412154,
+      "STOI_gain": -0.23224065979126057,
+      "error_energy_reduction_pct": 0.0,
+      "tests_with_SI-SDR_gain>0": 0
+    },
+    "input (noisy mixture)": {
+      "SI-SDR_out": 5.206902931549288,
+      "PESQ_out": 1.6061740016937256,
+      "STOI_out": 0.778653664232476
+    }
+  },
+  "enhancement_reproduction_vs_committed_csv": {
+    "mean_abs_diff_moss_sisdr_db": 0.0022530839191773565,
+    "mean_abs_diff_moss_pesq": 0.0004183969116210484,
+    "mean_abs_diff_moss_stoi": 0.00025841656798633486,
+    "mean_abs_diff_moss_errred_pct": 0.0028265091517835116,
+    "mean_abs_diff_input_sisdr_db": 0.002436556430579797
+  },
+  "enhancement_bundled_sample": {
+    "input": {
+      "sisdr": 3.7312238788519125,
+      "pesq": 1.7782715559005737,
+      "stoi": 0.660004210712878
+    },
+    "shipped_output": {
+      "sisdr": 7.883557239788157,
+      "pesq": 1.7658638954162598,
+      "stoi": 0.693147020766835
+    },
+    "live_convtasnet": {
+      "sisdr": -7.661093784979011,
+      "pesq": 1.2897592782974243,
+      "stoi": 0.5399610587714007
+    }
+  },
+  "task_classifier": {
+    "n": 28,
+    "accuracy_pct": 17.857142857142858,
+    "separation_recall_pct": 66.66666666666666,
+    "enhancement_recall_pct": 12.0
+  },
+  "separation_bundled_samples": [
+    {
+      "mix_sisdr": 0.0724695859514497,
+      "mix_stoi": 0.7085911419685722,
+      "sisdr": 13.167163682460226,
+      "stoi": 0.8944373610628648,
+      "sisdri": 13.094694096508777,
+      "mix_pesq": 1.6874058246612549,
+      "pesq": 2.4184892177581787,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Both speakers talking",
+      "model": "tasnet_v2_epoch50",
+      "variant": "pipeline(+Wiener)",
+      "mixture_equals_sum_of_refs_sisdr": 70.19906084820843
+    },
+    {
+      "mix_sisdr": 0.0724695859514497,
+      "mix_stoi": 0.7085911419685722,
+      "sisdr": 14.999218383219759,
+      "stoi": 0.914702188572112,
+      "sisdri": 14.92674879726831,
+      "mix_pesq": 1.6874058246612549,
+      "pesq": 2.691828489303589,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Both speakers talking",
+      "model": "tasnet_v2_epoch50",
+      "variant": "raw network",
+      "mixture_equals_sum_of_refs_sisdr": 70.19906084820843
+    },
+    {
+      "mix_sisdr": 0.0724695859514497,
+      "mix_stoi": 0.7085911419685722,
+      "sisdr": 13.170634279865318,
+      "stoi": 0.8965709530685555,
+      "sisdri": 13.09816469391387,
+      "mix_pesq": 1.6874058246612549,
+      "pesq": 2.45704185962677,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Both speakers talking",
+      "model": "gpu_v2_epoch05",
+      "variant": "pipeline(+Wiener)",
+      "mixture_equals_sum_of_refs_sisdr": 70.19906084820843
+    },
+    {
+      "mix_sisdr": 0.0724695859514497,
+      "mix_stoi": 0.7085911419685722,
+      "sisdr": 13.376528183693203,
+      "stoi": 0.9043067612808584,
+      "sisdri": 13.304058597741754,
+      "mix_pesq": 1.6874058246612549,
+      "pesq": 2.4914623498916626,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Both speakers talking",
+      "model": "gpu_v2_epoch05",
+      "variant": "raw network",
+      "mixture_equals_sum_of_refs_sisdr": 70.19906084820843
+    },
+    {
+      "mix_sisdr": 0.07246877087647685,
+      "mix_stoi": 0.7085910537481218,
+      "sisdr": 13.166312586178389,
+      "stoi": 0.8944525354195993,
+      "sisdri": 13.093843815301913,
+      "mix_pesq": 1.6874322891235352,
+      "pesq": 2.418481469154358,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Two overlapping speakers",
+      "model": "tasnet_v2_epoch50",
+      "variant": "pipeline(+Wiener)",
+      "mixture_equals_sum_of_refs_sisdr": 70.97199578349831
+    },
+    {
+      "mix_sisdr": 0.07246877087647685,
+      "mix_stoi": 0.7085910537481218,
+      "sisdr": 14.99920421772897,
+      "stoi": 0.914687374354718,
+      "sisdri": 14.926735446852494,
+      "mix_pesq": 1.6874322891235352,
+      "pesq": 2.6920416355133057,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Two overlapping speakers",
+      "model": "tasnet_v2_epoch50",
+      "variant": "raw network",
+      "mixture_equals_sum_of_refs_sisdr": 70.97199578349831
+    },
+    {
+      "mix_sisdr": 0.07246877087647685,
+      "mix_stoi": 0.7085910537481218,
+      "sisdr": 13.170080126476883,
+      "stoi": 0.8965602942545176,
+      "sisdri": 13.097611355600407,
+      "mix_pesq": 1.6874322891235352,
+      "pesq": 2.4571744203567505,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Two overlapping speakers",
+      "model": "gpu_v2_epoch05",
+      "variant": "pipeline(+Wiener)",
+      "mixture_equals_sum_of_refs_sisdr": 70.97199578349831
+    },
+    {
+      "mix_sisdr": 0.07246877087647685,
+      "mix_stoi": 0.7085910537481218,
+      "sisdr": 13.375606583648327,
+      "stoi": 0.9043139500773509,
+      "sisdri": 13.303137812771851,
+      "mix_pesq": 1.6874322891235352,
+      "pesq": 2.4912450313568115,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Two overlapping speakers",
+      "model": "gpu_v2_epoch05",
+      "variant": "raw network",
+      "mixture_equals_sum_of_refs_sisdr": 70.97199578349831
+    },
+    {
+      "mix_sisdr": 0.0724695859514497,
+      "mix_stoi": 0.7085911419685722,
+      "sisdr": 13.19761262381617,
+      "stoi": 0.8933496605814495,
+      "sisdri": 13.12514303786472,
+      "mix_pesq": 1.6874058246612549,
+      "pesq": 2.4123356342315674,
+      "perm": [
+        1,
+        0
+      ],
+      "sample": "Both speakers talking",
+      "model": "(shipped files)",
+      "variant": "stored Wiener-reconstructed",
+      "mixture_equals_sum_of_refs_sisdr": NaN
+    },
+    {
+      "mix_sisdr": 0.0724695859514497,
+      "mix_stoi": 0.7085911419685722,
+      "sisdr": -4.6171315676188325,
+      "stoi": 0.5377231919445721,
+      "sisdri": -4.689601153570282,
+      "mix_pesq": 1.6874058246612549,
+      "pesq": 1.4529743194580078,
+      "perm": [
+        0,
+        1
+      ],
+      "sample": "Both speakers talking",
+      "model": "(shipped files)",
+      "variant": "stored 'Separated Speaker' files",
+      "mixture_equals_sum_of_refs_sisdr": NaN
+    }
+  ],
+  "separation_conversation": [
+    {
+      "model": "tasnet_v2_epoch50",
+      "mix_sisdr_db": -0.12028335651268374,
+      "global_pit_sisdr_db": 0.08862755324893024,
+      "global_sisdri_db": 0.20891090976161397,
+      "window10s_sisdr_mean": 0.5068941685848891,
+      "window10s_sisdri_mean": 0.6821188653490935,
+      "window10s_sisdri_std": 9.843962577969311,
+      "window10s_sisdri_min": -34.42657004991089,
+      "window10s_pct_windows_improved": 75.0,
+      "mix_pesq": 3.361272582882329,
+      "pesq": 2.7034453279093693,
+      "mix_stoi": 0.8875351138344538,
+      "stoi": 0.753158701375423,
+      "inference_s": 2.886939525604248,
+      "rtf": 0.017218780766715513,
+      "perm_david_zira": [
+        0,
+        1
+      ]
+    },
+    {
+      "model": "gpu_v2_epoch05",
+      "mix_sisdr_db": -0.12028335651268374,
+      "global_pit_sisdr_db": -3.0180150084286153,
+      "global_sisdri_db": -2.8977316519159313,
+      "window10s_sisdr_mean": -0.8281032286451224,
+      "window10s_sisdri_mean": -0.6528785318809178,
+      "window10s_sisdri_std": 9.51522883977542,
+      "window10s_sisdri_min": -35.031228057166025,
+      "window10s_pct_windows_improved": 62.5,
+      "mix_pesq": 3.361272582882329,
+      "pesq": 2.2630175603063485,
+      "mix_stoi": 0.8875351138344538,
+      "stoi": 0.6871329380563919,
+      "inference_s": 2.7964437007904053,
+      "rtf": 0.016679030018924387,
+      "perm_david_zira": [
+        0,
+        1
+      ]
+    }
+  ],
+  "asr": [
+    {
+      "condition": "clean reference tracks (ASR ceiling)",
+      "wer_david": 0.15625,
+      "wer_zira": 0.13679245283018868,
+      "wer_mean": 0.14652122641509435
+    },
+    {
+      "condition": "unseparated mixture (floor)",
+      "wer_david": 1.0989583333333333,
+      "wer_zira": 1.0235849056603774,
+      "wer_mean": 1.0612716194968552
+    },
+    {
+      "condition": "separated by tasnet_v2_epoch50 (+Wiener)",
+      "wer_david": 0.46875,
+      "wer_zira": 0.4716981132075472,
+      "wer_mean": 0.4702240566037736
+    },
+    {
+      "condition": "separated by gpu_v2_epoch05 (+Wiener)",
+      "wer_david": 0.796875,
+      "wer_zira": 0.8915094339622641,
+      "wer_mean": 0.844192216981132
+    }
+  ]
+}

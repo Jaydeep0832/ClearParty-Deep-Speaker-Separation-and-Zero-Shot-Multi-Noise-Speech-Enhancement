@@ -1,0 +1,998 @@
+{
+  "enhancement": {
+    "enh_01_single": {
+      "condition": "single",
+      "noises": [
+        "DEMAND/TBUS/ch02.wav"
+      ],
+      "seconds": 85.3,
+      "systems": {
+        "input (noisy)": {
+          "full": {
+            "PESQ_WB": 3.048795700073242,
+            "PESQ_NB": 3.891030788421631,
+            "STOI": 0.995763922711746,
+            "SI_SDR": 5.000217765060255
+          },
+          "tail": {
+            "PESQ_WB": 3.516899824142456,
+            "PESQ_NB": 4.071378231048584,
+            "STOI": 0.9982840469777982,
+            "SI_SDR": 19.77886074151713
+          },
+          "WER": 0.0448,
+          "transcript": "In the debate between the senior societies, her defense of the 15th Amendment had been not only a notable bit of reasoning, but delivered with real enthusiasm. The South, she had not thought of seriously, and yet, knowing of its delightful hospitality and mild climate, she was not averse to Charleston or New Orleans. John Taylor, who had supported her through college, was interested in cotton. Better go, he had counseled, sententiously. Might learn something useful down there. But John, there's no society, just elementary work. Been looking up Toomes County. Find some Crustwells there. Big plantations, rated at $250,000. Some others, too. Big Cotton County. You ought to know, John. If I teach Negroes, I'll scarcely see much of people in my own class. At any rate, I say go.\" Here she was teaching dirty children and the smell of confused odors and bodily perspiration was, to her, at times unbearable. She wanted a glance of the new books and periodicals and talk of great philanthropies and reforms. So for the hundredth time she was thinking today, She walked alone up the lane back of the barn and then slowly down through the bottoms"
+        },
+        "pretrained": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "full": {
+            "PESQ_WB": 3.920865535736084,
+            "PESQ_NB": 4.2055583000183105,
+            "STOI": 0.9972400410513116,
+            "SI_SDR": 23.42926620503414
+          },
+          "tail": {
+            "PESQ_WB": 3.958754301071167,
+            "PESQ_NB": 4.238771915435791,
+            "STOI": 0.9977478606568266,
+            "SI_SDR": 24.08975242365832
+          },
+          "seconds_cpu": 21.2,
+          "transcript": "In the debate between the senior societies, her defense of the Fifteenth Amendment had been not only a notable bit of reasoning, but delivered with real enthusiasm. The South she had not thought of seriously, and yet, knowing of its delightful hospitality and mild climate, she was not averse to Charleston or New Orleans. John Taylor, who had supported her through college, was interested in cotton. Better go, he had counseled sententiously. Might learn something useful down there. But John, there's no society, just elementary work. Been looking up Tumes County, find some Crustwells there. Big plantations, rated at $250,000. Some others too, Big Cotton County. You ought to know, John. If I teach Negroes, I'll scarcely see much of people in my own class. At any rate, I say go.\" Here she was teaching dirty children, and the smell of confused odors and bodily perspiration was to her at times unbearable. She wanted a glance of the new books and periodicals, and talk of great philanthropies and reforms. So for the hundredth time she was thinking today, as she walked alone, up the lane back of the bard, and then slowly down through the bottoms.",
+          "WER": 0.0398
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "full": {
+            "PESQ_WB": 4.0323076248168945,
+            "PESQ_NB": 4.253635883331299,
+            "STOI": 0.9975368162370893,
+            "SI_SDR": 24.345119904111925
+          },
+          "tail": {
+            "PESQ_WB": 4.133035659790039,
+            "PESQ_NB": 4.3056721687316895,
+            "STOI": 0.9982095320311588,
+            "SI_SDR": 24.405607592522358
+          },
+          "seconds_cpu": 21.0,
+          "transcript": "In the debate between the senior societies, her defense of the Fifteenth Amendment had been not only a notable bit of reasoning, but delivered with real enthusiasm. The South she had not thought of seriously, and yet, knowing of its delightful hospitality and mild climate, she was not averse to Charleston or New Orleans. John Taylor, who had supported her through college, was interested in cotton. Better go, he had counseled sententiously. Might learn something useful down there. But John, there's no society, just elementary work. Been looking up Tumes County, find some Crustwells there. Big plantations, rated at $250,000. Some others too, Big Cotton County. You ought to know, John. If I teach Negroes, I'll scarcely see much of people in my own class. At any rate, I say go.\" Here she was teaching dirty children, and the smell of confused odors and bodily perspiration was to her at times unbearable. She wanted a glance of the new books and periodicals, and talk of great philanthropies and reforms. So for the hundredth time she was thinking today, as she walked alone, up the lane back of the bard, and then slowly down through the bottoms.",
+          "WER": 0.0398
+        }
+      },
+      "reference_text": "IN THE DEBATE BETWEEN THE SENIOR SOCIETIES HER DEFENCE OF THE FIFTEENTH AMENDMENT HAD BEEN NOT ONLY A NOTABLE BIT OF REASONING BUT DELIVERED WITH REAL ENTHUSIASM THE SOUTH SHE HAD NOT THOUGHT OF SERIOUSLY AND YET KNOWING OF ITS DELIGHTFUL HOSPITALITY AND MILD CLIMATE SHE WAS NOT AVERSE TO CHARLESTON OR NEW ORLEANS JOHN TAYLOR WHO HAD SUPPORTED HER THROUGH COLLEGE WAS INTERESTED IN COTTON BETTER GO HE HAD COUNSELLED SENTENTIOUSLY MIGHT LEARN SOMETHING USEFUL DOWN THERE BUT JOHN THERE'S NO SOCIETY JUST ELEMENTARY WORK BEEN LOOKING UP TOOMS COUNTY FIND SOME CRESSWELLS THERE BIG PLANTATIONS RATED AT TWO HUNDRED AND FIFTY THOUSAND DOLLARS SOME OTHERS TOO BIG COTTON COUNTY YOU OUGHT TO KNOW JOHN IF I TEACH NEGROES I'LL SCARCELY SEE MUCH OF PEOPLE IN MY OWN CLASS AT ANY RATE I SAY GO HERE SHE WAS TEACHING DIRTY CHILDREN AND THE SMELL OF CONFUSED ODORS AND BODILY PERSPIRATION WAS TO HER AT TIMES UNBEARABLE SHE WANTED A GLANCE OF THE NEW BOOKS AND PERIODICALS AND TALK OF GREAT PHILANTHROPIES AND REFORMS SO FOR THE HUNDREDTH TIME SHE WAS THINKING TODAY AS SHE WALKED ALONE UP THE LANE BACK OF THE BARN AND THEN SLOWLY DOWN THROUGH THE BOTTOMS"
+    },
+    "enh_02_single": {
+      "condition": "single",
+      "noises": [
+        "DEMAND/PCAFETER/ch03.wav"
+      ],
+      "seconds": 85.0,
+      "systems": {
+        "input (noisy)": {
+          "full": {
+            "PESQ_WB": 1.1915327310562134,
+            "PESQ_NB": 1.8439619541168213,
+            "STOI": 0.8787756642573855,
+            "SI_SDR": 4.990653974301792
+          },
+          "tail": {
+            "PESQ_WB": 1.2541310787200928,
+            "PESQ_NB": 1.8531494140625,
+            "STOI": 0.8671150845058918,
+            "SI_SDR": 4.531840346170553
+          },
+          "WER": 0.0441,
+          "transcript": "All about him was a tumult of bright and broken color, scattered in broad splashes. The mergancer had a crested head of iridescent green-black, a broad color of lustrous white, black back, black and white wings, white belly, sides finely penciled in black and white, and a breast of rich chestnut red streaked with black. His feet were red, his long, narrow beak, with its sawtooth edges and sharp hooked tip was bright red. But here he was at a terrible disadvantage as compared with the owls, hawks, and eagles, he had no rending claws. But suddenly, straight and swift as a diving cormorant, he shot down into the toilet and disappeared beneath the surface. Once fairly a wing, however, he wheeled and made back hurriedly for his perch. It might have seemed that a trout of this size was a fairly substantial meal, but such was his keenness that even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more appearing downward into the torrent in search of fresh prey. In despair, he hurled himself downward too soon. The great hawk fouled hurriedly, who retrieved his prey from the ground. The cat growled softly, picked up the prize in her jaws, and trotted into the bushes to devour it."
+        },
+        "pretrained": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "full": {
+            "PESQ_WB": 2.454329013824463,
+            "PESQ_NB": 3.2462685108184814,
+            "STOI": 0.9582150932320765,
+            "SI_SDR": 14.759394596058684
+          },
+          "tail": {
+            "PESQ_WB": 2.27940034866333,
+            "PESQ_NB": 3.163219928741455,
+            "STOI": 0.9524990547366375,
+            "SI_SDR": 13.98563650015557
+          },
+          "seconds_cpu": 20.6,
+          "transcript": "All about him was a tumult of bright and broken colors, scattered in broad splashes. The mergancer had a crested head of iridescent green-black, a broad collar of lustrous white, black back, black and white wings, white belly, sides finely penciled in black and white, and a breast of rich chestnut red streaked with black. His feet were red, his long, narrow beak, with its sawtooth-edges and sharp hooked tip was bright red. But here he was at a terrible disadvantage, as compared with the owls, hawks, and eagles, he had no rending-claws. But suddenly, straight and swift as a diving cormorant, he shot down into the torrent and disappeared beneath the surface. Once fairly a wing, however, he wheeled and made back hurriedly for his perch. It might have seemed that a trout of this size was a fairly substantial meal, but such Such was his keenness that, even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more appearing downward into the torrent in search of fresh prey. In despair he hurled himself downward too soon. The great hawk fouled hurriedly, who retrieved his prey from the ground. The cat growled softly, picked up the prize in her jaws, and trotted into the bushes to devour it.",
+          "WER": 0.0441
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "full": {
+            "PESQ_WB": 2.466127395629883,
+            "PESQ_NB": 3.2314491271972656,
+            "STOI": 0.9602727276192273,
+            "SI_SDR": 14.874670744711768
+          },
+          "tail": {
+            "PESQ_WB": 2.3223752975463867,
+            "PESQ_NB": 3.1472229957580566,
+            "STOI": 0.9552793661097287,
+            "SI_SDR": 14.11179530686763
+          },
+          "seconds_cpu": 20.3,
+          "transcript": "All about him was a tumult of bright and broken colors, scattered in broad splashes. The mergancer had a crested head of iridescent green-black, a broad collar of lustrous white, black back, black and white wings, white belly, sides finely penciled in black and white, and a breast of rich chestnut red streaked with black. His feet were red, his long, narrow beak, with its sawtooth-edges and sharp hooked tip was bright red. But here he was at a terrible disadvantage, as compared with the owls, hawks, and eagles, he had no rending-claws. But suddenly, straight and swift as a diving cormorant, he shot down into the torrent and disappeared beneath the surface. Once fairly a wing, however, he wheeled and made back hurriedly for his perch. It might have seemed that a trout of this size was a fairly substantial meal, but such Such was his keenness that, even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more peering downward into the torrent in search of fresh prey. In despair he hurled himself downward too soon. The great hawk fouled hurriedly, who retrieved his prey from the ground. The cat growled softly, picked up the prize in her jaws, and trotted into the bushes to devour it.",
+          "WER": 0.0396
+        }
+      },
+      "reference_text": "ALL ABOUT HIM WAS A TUMULT OF BRIGHT AND BROKEN COLOR SCATTERED IN BROAD SPLASHES THE MERGANSER HAD A CRESTED HEAD OF IRIDESCENT GREEN BLACK A BROAD COLLAR OF LUSTROUS WHITE BLACK BACK BLACK AND WHITE WINGS WHITE BELLY SIDES FINELY PENCILLED IN BLACK AND WHITE AND A BREAST OF RICH CHESTNUT RED STREAKED WITH BLACK HIS FEET WERE RED HIS LONG NARROW BEAK WITH ITS SAW TOOTHED EDGES AND SHARP HOOKED TIP WAS BRIGHT RED BUT HERE HE WAS AT A TERRIBLE DISADVANTAGE AS COMPARED WITH THE OWLS HAWKS AND EAGLES HE HAD NO RENDING CLAWS BUT SUDDENLY STRAIGHT AND SWIFT AS A DIVING CORMORANT HE SHOT DOWN INTO THE TORRENT AND DISAPPEARED BENEATH THE SURFACE ONCE FAIRLY A WING HOWEVER HE WHEELED AND MADE BACK HURRIEDLY FOR HIS PERCH IT MIGHT HAVE SEEMED THAT A TROUT OF THIS SIZE WAS A FAIRLY SUBSTANTIAL MEAL BUT SUCH WAS HIS KEENNESS THAT EVEN WHILE THE WIDE FLUKES OF HIS ENGORGED VICTIM WERE STILL STICKING OUT AT THE CORNERS OF HIS BEAK HIS FIERCE RED EYES WERE ONCE MORE PEERING DOWNWARD INTO THE TORRENT IN SEARCH OF FRESH PREY IN DESPAIR HE HURLED HIMSELF DOWNWARD TOO SOON THE GREAT HAWK FOLLOWED HURRIEDLY TO RETRIEVE HIS PREY FROM THE GROUND THE CAT GROWLED SOFTLY PICKED UP THE PRIZE IN HER JAWS AND TROTTED INTO THE BUSHES TO DEVOUR IT"
+    },
+    "enh_03_single": {
+      "condition": "single",
+      "noises": [
+        "DEMAND/SPSQUARE/ch04.wav"
+      ],
+      "seconds": 98.3,
+      "systems": {
+        "input (noisy)": {
+          "full": {
+            "PESQ_WB": 1.6465140581130981,
+            "PESQ_NB": 2.7453622817993164,
+            "STOI": 0.9613705478740827,
+            "SI_SDR": 5.001054902700959
+          },
+          "tail": {
+            "PESQ_WB": 1.6077239513397217,
+            "PESQ_NB": 2.6283490657806396,
+            "STOI": 0.9551847419224436,
+            "SI_SDR": 6.852521588974931
+          },
+          "WER": 0.0222,
+          "transcript": "You'll never dig it out of the Astor Library.\" To the young American, here or elsewhere, the paths to fortune are innumerable, and all open. There is invitation in the air and success in all his wide horizon. He has no traditions to bind him or guide him, and his impulse is to break away from the occupation his father has followed, and make a new way for himself. The modest fellow would have liked fame thrust upon him for some worthy achievement. It might be for a book, or for the skillful management of some great newspaper, or for some daring expedition like that of Lieutenant Strain or Dr. Kane. He was unable to decide exactly what it should be. Sometimes he thought he would like to stand in a conspicuous pulpit and humbly preach the gospel of repentance, and it even crossed his mind that it would be noble to give himself to a missionary life to some benighted region, where the date palm grows, and the nightingale's voice is in tune, and the bull-bull sings on the off nights. Law seemed to him well enough as a science, but he never could discover a practical case where it appeared to him worthwhile to go to law, and all the clients who stopped with his new clerk in the anti-room of the law office where he was writing, Philip invariably advised to settle, no matter how, but settle, greatly to the disgust of his employer, who knew that justice between man and man could only be attained by the recognized processes with the attendant fees."
+        },
+        "pretrained": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "full": {
+            "PESQ_WB": 3.3122081756591797,
+            "PESQ_NB": 3.872512102127075,
+            "STOI": 0.9878485495414058,
+            "SI_SDR": 18.24586924912949
+          },
+          "tail": {
+            "PESQ_WB": 3.1820297241210938,
+            "PESQ_NB": 3.7993412017822266,
+            "STOI": 0.9863226463063788,
+            "SI_SDR": 19.402079609587652
+          },
+          "seconds_cpu": 23.9,
+          "transcript": "You'll never dig it out of the Astor Library.\" To the young American, here or elsewhere, the paths to fortune are innumerable, and all open. There is invitation in the air and success in all his wide horizon. He has no traditions to bind him or guide him, and his impulse is to break away from the occupation his father has followed, and make a new way for himself. The modest fellow would have liked fame thrust upon him for some worthy achievement. It might be for a book, or for the skillful management of some great newspaper, or for some daring expedition like that of Lieutenant Strain or Dr. Kane. He was unable to decide exactly what it should be. Sometimes he thought he would like to stand in a conspicuous pulpit and humbly preach the gospel of repentance, and it even crossed his mind that it would be noble to give himself to a missionary life to some benighted region, where the date palm grows, and the nightingale's voice is in tune, and the bull-bull sings on the off nights. Law seemed to him well enough as a science, but he never could discover a practical case where it appeared to him worthwhile to go to law, and all the clients who stopped with this new clerk in the anti-room of the law office where he was writing, Philip invariably advised to settle, no matter how, but settle, greatly to the disgust of his employer, who knew that justice between man and man could only be attained by the recognized processes with the attendant fees.",
+          "WER": 0.0185
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "full": {
+            "PESQ_WB": 3.3735053539276123,
+            "PESQ_NB": 3.8882675170898438,
+            "STOI": 0.9880986606965994,
+            "SI_SDR": 18.797581286975316
+          },
+          "tail": {
+            "PESQ_WB": 3.1992251873016357,
+            "PESQ_NB": 3.8053336143493652,
+            "STOI": 0.9863589942173442,
+            "SI_SDR": 19.823573497506
+          },
+          "seconds_cpu": 23.5,
+          "transcript": "You'll never dig it out of the Astor Library. To the young American, here or elsewhere, the paths to fortune are innumerable, and all open. There is invitation in the air and success in all his wide horizon. He has no traditions to bind him or guide him, and his impulse is to break away from the occupation his father has followed, and make a new way for himself. The modest fellow would have liked fame thrust upon him for some worthy achievement. It might be for a book, or for the skillful management of some great newspaper, or for some daring expedition like that of Lieutenant Strain or Dr. Kane. He was unable to decide exactly what it should be. Sometimes he thought he would like to stand in a conspicuous pulpit and humbly preach the gospel of repentance, and it even crossed his mind that it would be noble to give himself to a missionary life to some benighted region, where the date palm grows, and the nightingale's voice is in tune, and the bull-bull sings on the off nights. Law seemed to him well enough as a science, but he never could discover a practical case where it appeared to him worthwhile to go to law, and all the clients who stopped with this new clerk in the anti-room of the law office where he was writing, Philip invariably advised to settle, no matter how, but settle, greatly to the disgust of his employer, who knew that justice between man and man could only be attained by the recognized processes with the attendant fees.",
+          "WER": 0.0185
+        }
+      },
+      "reference_text": "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY TO THE YOUNG AMERICAN HERE OR ELSEWHERE THE PATHS TO FORTUNE ARE INNUMERABLE AND ALL OPEN THERE IS INVITATION IN THE AIR AND SUCCESS IN ALL HIS WIDE HORIZON HE HAS NO TRADITIONS TO BIND HIM OR GUIDE HIM AND HIS IMPULSE IS TO BREAK AWAY FROM THE OCCUPATION HIS FATHER HAS FOLLOWED AND MAKE A NEW WAY FOR HIMSELF THE MODEST FELLOW WOULD HAVE LIKED FAME THRUST UPON HIM FOR SOME WORTHY ACHIEVEMENT IT MIGHT BE FOR A BOOK OR FOR THE SKILLFUL MANAGEMENT OF SOME GREAT NEWSPAPER OR FOR SOME DARING EXPEDITION LIKE THAT OF LIEUTENANT STRAIN OR DOCTOR KANE HE WAS UNABLE TO DECIDE EXACTLY WHAT IT SHOULD BE SOMETIMES HE THOUGHT HE WOULD LIKE TO STAND IN A CONSPICUOUS PULPIT AND HUMBLY PREACH THE GOSPEL OF REPENTANCE AND IT EVEN CROSSED HIS MIND THAT IT WOULD BE NOBLE TO GIVE HIMSELF TO A MISSIONARY LIFE TO SOME BENIGHTED REGION WHERE THE DATE PALM GROWS AND THE NIGHTINGALE'S VOICE IS IN TUNE AND THE BUL BUL SINGS ON THE OFF NIGHTS LAW SEEMED TO HIM WELL ENOUGH AS A SCIENCE BUT HE NEVER COULD DISCOVER A PRACTICAL CASE WHERE IT APPEARED TO HIM WORTH WHILE TO GO TO LAW AND ALL THE CLIENTS WHO STOPPED WITH THIS NEW CLERK IN THE ANTE ROOM OF THE LAW OFFICE WHERE HE WAS WRITING PHILIP INVARIABLY ADVISED TO SETTLE NO MATTER HOW BUT SETTLE GREATLY TO THE DISGUST OF HIS EMPLOYER WHO KNEW THAT JUSTICE BETWEEN MAN AND MAN COULD ONLY BE ATTAINED BY THE RECOGNIZED PROCESSES WITH THE ATTENDANT FEES"
+    },
+    "enh_04_multi": {
+      "condition": "multi",
+      "noises": [
+        "DEMAND/DLIVING/ch06.wav",
+        "DEMAND/OOFFICE/ch06.wav",
+        "ESC-50 fold-5 events (11 clips)"
+      ],
+      "seconds": 81.8,
+      "systems": {
+        "input (noisy)": {
+          "full": {
+            "PESQ_WB": 1.6673991680145264,
+            "PESQ_NB": 2.510632276535034,
+            "STOI": 0.8858409931495266,
+            "SI_SDR": 5.025231658927272
+          },
+          "tail": {
+            "PESQ_WB": 1.266419529914856,
+            "PESQ_NB": 2.549661636352539,
+            "STOI": 0.9255475783704261,
+            "SI_SDR": 8.130367639986577
+          },
+          "WER": 0.0462,
+          "transcript": "He began a confused complaint against the wizard, who had vanished behind the curtain on the left. Kiv not so earnest a mind to these mummeries, child. A golden fortune and a happy life? He was like unto my father, in a way, and yet was not my father. Also, there was a stripling page who turned into a maid. This was so sweet a lady, sir, and in some manner I do think she died. But then the picture was gone as quickly as it came. Sister Nell, do you hear these marvels? Take your place and let us see what the crystal can show to you. Like is not, young master, though I am an old man. Forthwith all ran to the opening of the tent to see what might be amiss, but Master Will, who peeped out first, needed no more than one glance. He gave way to the others very readily and retreated unperceived by the squire and Mistress Fitzhoothed to the rear of the tent. of a-knotting-ham, a-knotting-ham!\" Before them fled the stroller and his three sons, capless and terrified. \"'What is that tumult and rioting?\" cried out the squire, authoritatively, and he blew twice on the silver whistle which hung in his belt. \"'Nay, we refused their request most politely, most noble,' said the little stroller. And then they became vexed, and would have snatched your purse from us.\""
+        },
+        "pretrained": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "full": {
+            "PESQ_WB": 2.7893669605255127,
+            "PESQ_NB": 3.8611700534820557,
+            "STOI": 0.9443582466729321,
+            "SI_SDR": 12.534130615153494
+          },
+          "tail": {
+            "PESQ_WB": 3.1370928287506104,
+            "PESQ_NB": 3.983318328857422,
+            "STOI": 0.9668070113981382,
+            "SI_SDR": 14.778929187247476
+          },
+          "seconds_cpu": 19.8,
+          "transcript": "He began a confused complaint against the wizard, who had vanished behind the curtain on the left. \"'Kiv not so earnest a mind to these mummeries, child, a golden fortune and a happy life!\" He was like unto my father, in a way, and yet was not my father. Also there was a stripling page who turned into a maid. This was so sweet a lady, sir, and in some manner I do think she died. But then the picture was gone as quickly as it came. \"'Sister Nell, do you hear these marvels? Take your place and let us see what the crystal can show to you.\" Like as not, young master, though I am an old man. Forthwith all ran to the opening of the tent to see what might be amiss, but Master Will, who peeped out first, needed no more than one glance. He gave way to the others very readily, and retreated unperceived by the squire and Mistress Fitzhoothed to the rear of the tent. Cries of a-knotting him, a-knotting him! Before them fled the stroller and his three sons, capless and terrified. \"'What is that tumult and rioting?' cried out the squire authoritatively, and he blew twice on the silver whistle which hung it his belt. \"'Nay, we refused their request most politely, most noble,' said the little stroller. \"'And then they became vexed, and would have snatched your purse from us.' Thanks for watching!",
+          "WER": 0.0504
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "full": {
+            "PESQ_WB": 2.9925501346588135,
+            "PESQ_NB": 3.8708014488220215,
+            "STOI": 0.9457684379880194,
+            "SI_SDR": 13.156733082369524
+          },
+          "tail": {
+            "PESQ_WB": 3.3455252647399902,
+            "PESQ_NB": 3.9556326866149902,
+            "STOI": 0.9679238546627847,
+            "SI_SDR": 15.261200129220745
+          },
+          "seconds_cpu": 19.4,
+          "transcript": "He began a confused complaint against the wizard, who had vanished behind the curtain on the left. \"'Kiv not so earnest a mind to these mummeries, child, a golden fortune and a happy life!\" He was like unto my father, in a way, and yet was not my father. Also there was a stripling page who turned into a maid. This was so sweet a lady, sir, and in some manner I do think she died. But then the picture was gone as quickly as it came. \"'Sister Nell, do you hear these marvels? Take your place, and let us see what the crystal can show to you.\" Like as not, young master, though I am an old man. Forthwith all ran to the opening of the tent to see what might be amiss, but Master Will, who peeped out first, needed no more than one glance. He gave way to the others very readily, and retreated unperceived by the squire and Mistress Fitzhoothed to the rear of the tent. Cries of a-knotting him, a-knotting him! Before them fled the stroller and his three sons, capless and terrified. \"'What is that tumult and rioting?' cried out the squire authoritatively, and he blew twice on the silver whistle which hung it his belt. \"'Nay, we refused their request most politely, most noble,' said the little stroller. \"'And then they became vexed, and would have snatched your purse from us.' Thanks for watching!",
+          "WER": 0.0504
+        }
+      },
+      "reference_text": "HE BEGAN A CONFUSED COMPLAINT AGAINST THE WIZARD WHO HAD VANISHED BEHIND THE CURTAIN ON THE LEFT GIVE NOT SO EARNEST A MIND TO THESE MUMMERIES CHILD A GOLDEN FORTUNE AND A HAPPY LIFE HE WAS LIKE UNTO MY FATHER IN A WAY AND YET WAS NOT MY FATHER ALSO THERE WAS A STRIPLING PAGE WHO TURNED INTO A MAID THIS WAS SO SWEET A LADY SIR AND IN SOME MANNER I DO THINK SHE DIED BUT THEN THE PICTURE WAS GONE AS QUICKLY AS IT CAME SISTER NELL DO YOU HEAR THESE MARVELS TAKE YOUR PLACE AND LET US SEE WHAT THE CRYSTAL CAN SHOW TO YOU LIKE AS NOT YOUNG MASTER THOUGH I AM AN OLD MAN FORTHWITH ALL RAN TO THE OPENING OF THE TENT TO SEE WHAT MIGHT BE AMISS BUT MASTER WILL WHO PEEPED OUT FIRST NEEDED NO MORE THAN ONE GLANCE HE GAVE WAY TO THE OTHERS VERY READILY AND RETREATED UNPERCEIVED BY THE SQUIRE AND MISTRESS FITZOOTH TO THE REAR OF THE TENT CRIES OF A NOTTINGHAM A NOTTINGHAM BEFORE THEM FLED THE STROLLER AND HIS THREE SONS CAPLESS AND TERRIFIED WHAT IS THE TUMULT AND RIOTING CRIED OUT THE SQUIRE AUTHORITATIVELY AND HE BLEW TWICE ON A SILVER WHISTLE WHICH HUNG AT HIS BELT NAY WE REFUSED THEIR REQUEST MOST POLITELY MOST NOBLE SAID THE LITTLE STROLLER AND THEN THEY BECAME VEXED AND WOULD HAVE SNATCHED YOUR PURSE FROM US"
+    },
+    "enh_05_multi": {
+      "condition": "multi",
+      "noises": [
+        "DEMAND/TBUS/ch07.wav",
+        "DEMAND/PCAFETER/ch09.wav",
+        "DEMAND/SPSQUARE/ch10.wav",
+        "ESC-50 fold-5 events (11 clips)"
+      ],
+      "seconds": 82.4,
+      "systems": {
+        "input (noisy)": {
+          "full": {
+            "PESQ_WB": 1.2600412368774414,
+            "PESQ_NB": 1.8453773260116577,
+            "STOI": 0.8813124196256906,
+            "SI_SDR": 4.996307875360305
+          },
+          "tail": {
+            "PESQ_WB": 1.2809906005859375,
+            "PESQ_NB": 1.8729634284973145,
+            "STOI": 0.8818437331809059,
+            "SI_SDR": 4.471958229997119
+          },
+          "WER": 0.0345,
+          "transcript": "This was what did the mischief so far as the running away was concerned. It is hardly necessary to say more of them here. From the manner in which he expressed himself, with regard to Robert Holland, no man in the whole range of his recollections will be longer remembered than he. His enthrallment while under Holland will hardly ever be forgotten. Of this party, Edward, a boy of seventeen, called forth much sympathy. He too was claimed by Holland, John Wesley Kombash, Jacob Taylor, and Thomas Edward Skinner. A few years back, one of their slaves, a coachman, was kept on the coach box one cold night when they were out at a ball until he became almost frozen to death. In fact, he did die in the infirmary from the effects of the frost about one week afterwards. The doctor who attended the injured creature in this case was simply told that she slipped and fell down the stairs as she was coming down. Another case, said John Wesley, was a little girl, half grown, who was washing windows upstairs one day and, unluckily, fell asleep in the window, and in this position was found by her mistress. In a rage, the mistress hit her, a heavy slap, knocked her out of the window, and she fell to the pavement and died in a few hours from the effects thereof."
+        },
+        "pretrained": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "full": {
+            "PESQ_WB": 2.9434778690338135,
+            "PESQ_NB": 3.472738027572632,
+            "STOI": 0.9687640141779625,
+            "SI_SDR": 16.67982187188147
+          },
+          "tail": {
+            "PESQ_WB": 2.962397813796997,
+            "PESQ_NB": 3.5010523796081543,
+            "STOI": 0.970738607100528,
+            "SI_SDR": 16.565414488958854
+          },
+          "seconds_cpu": 19.9,
+          "transcript": "This was what did the mischief so far as the running away was concerned. It is hardly necessary to say more of them here. From the manner in which he expressed himself, in regard to Robert Holland, no man in the whole range of his recollections will be longer remembered than he. His enthrallment while under Holland will hardly ever be forgotten. Of this party, Edward, a boy of seventeen, called forth much sympathy. He too was claimed by Holland, John Wesley Pombash, Jacob Taylor, and Thomas Edward Skinner. A few years back one of their slaves, a coachman, was kept on the coachbox one cold night when they were out at a ball until he became almost frozen to death. In fact, he did die in the infirmary from the effects of the frost about one week afterwards. The doctor who attended the injured creature in this case was simply told that she slipped and fell down the stairs as she was coming down. Another case, said John Wesley, was a little girl, half grown, who was washing windows upstairs one day and, unluckily, fell asleep in the window, and in this position was found by her mistress. In a rage, the mistress hid her, a heavy slap, knocked her out of the window, and she fell to the pavement and died in a few hours from the effects thereof.",
+          "WER": 0.0517
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormerGAN_SE_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "full": {
+            "PESQ_WB": 2.9906396865844727,
+            "PESQ_NB": 3.500328540802002,
+            "STOI": 0.9690423626920124,
+            "SI_SDR": 16.684869157519408
+          },
+          "tail": {
+            "PESQ_WB": 3.0133872032165527,
+            "PESQ_NB": 3.536181926727295,
+            "STOI": 0.9709185054362781,
+            "SI_SDR": 16.545086933017178
+          },
+          "seconds_cpu": 19.6,
+          "transcript": "This was what did the mischief so far as the running away was concerned. It is hardly necessary to say more of them here. From the manner in which he expressed himself, in regard to Robert Holland, no man in the whole range of his recollections will be longer remembered than he. His enthrallment while under Holland will hardly ever be forgotten. Of this party, Edward, a boy of seventeen, called forth much sympathy. He too was claimed by Holland, John Wesley Pombash, Jacob Taylor, and Thomas Edward Skinner. A few years back one of their slaves, a coachman, was kept on the coachbox one cold night when they were out at a ball until he became almost frozen to death. In fact, he did die in the infirmary from the effects of the frost about one week afterwards. The doctor who attended the injured creature in this case was simply told that she slipped and fell down the stairs as she was coming down. Another case, said John Wesley, was a little girl, half grown, who was washing windows upstairs one day, and, unluckily, fell asleep in the window, and in this position was found by her mistress. In a rage, the mistress hid her, a heavy slap, knocked her out of the window, and He fell to the pavement and died in a few hours from the effects thereof.",
+          "WER": 0.056
+        }
+      },
+      "reference_text": "THIS WAS WHAT DID THE MISCHIEF SO FAR AS THE RUNNING AWAY WAS CONCERNED IT IS HARDLY NECESSARY TO SAY MORE OF THEM HERE FROM THE MANNER IN WHICH HE EXPRESSED HIMSELF WITH REGARD TO ROBERT HOLLAN NO MAN IN THE WHOLE RANGE OF HIS RECOLLECTIONS WILL BE LONGER REMEMBERED THAN HE HIS ENTHRALMENT WHILE UNDER HOLLAN WILL HARDLY EVER BE FORGOTTEN OF THIS PARTY EDWARD A BOY OF SEVENTEEN CALLED FORTH MUCH SYMPATHY HE TOO WAS CLAIMED BY HOLLAN JOHN WESLEY COMBASH JACOB TAYLOR AND THOMAS EDWARD SKINNER A FEW YEARS BACK ONE OF THEIR SLAVES A COACHMAN WAS KEPT ON THE COACH BOX ONE COLD NIGHT WHEN THEY WERE OUT AT A BALL UNTIL HE BECAME ALMOST FROZEN TO DEATH IN FACT HE DID DIE IN THE INFIRMARY FROM THE EFFECTS OF THE FROST ABOUT ONE WEEK AFTERWARDS THE DOCTOR WHO ATTENDED THE INJURED CREATURE IN THIS CASE WAS SIMPLY TOLD THAT SHE SLIPPED AND FELL DOWN STAIRS AS SHE WAS COMING DOWN ANOTHER CASE SAID JOHN WESLEY WAS A LITTLE GIRL HALF GROWN WHO WAS WASHING WINDOWS UP STAIRS ONE DAY AND UNLUCKILY FELL ASLEEP IN THE WINDOW AND IN THIS POSITION WAS FOUND BY HER MISTRESS IN A RAGE THE MISTRESS HIT HER A HEAVY SLAP KNOCKED HER OUT OF THE WINDOW AND SHE FELL TO THE PAVEMENT AND DIED IN A FEW HOURS FROM THE EFFECTS THEREOF"
+    }
+  },
+  "separation": {
+    "sep_01": {
+      "genders": "F+M",
+      "seconds": 88.6,
+      "systems": {
+        "pretrained": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "seconds_cpu": 18.4,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 2.960097551345825,
+              "PESQ_NB": 3.6486692428588867,
+              "STOI": 0.9774562831420823,
+              "SI_SDR": 18.540390375000065
+            },
+            "tail": {
+              "PESQ_WB": 3.0629823207855225,
+              "PESQ_NB": 3.70574951171875,
+              "STOI": 0.9790887345494462,
+              "SI_SDR": 20.074184685511383
+            },
+            "SI_SDRi": 19.383,
+            "transcript": "I will endeavor in my statement to avoid such terms as would serve to limit the events to any particular place, or give a clue as to the people concerned. I had always known him to be restless in his manner, but on this particular occasion he was in such a state of uncontrollable agitation that it was clear something very unusual had occurred. My friend's temper had not improved, since he had been deprived of the congenial surroundings of Baker Street. his scrap-books, his chemicals, and his home-land tidiness, he was an uncomfortable man. I had to read it over carefully, as the text must be absolutely correct. I was absent rather more than an hour. The only duplicate which existed so far as I knew was that which belonged to my servant, Bannister, a man who has looked after my room for ten years, and whose honesty is absolutely above suspicion. The moment I looked at my table I was aware that someone had rummaged among my papers. The proof was in three long slips. I had left them all together. The alternative was that someone passing had observed the key in the door, had known that I was out, and had entered to look at the papers. I gave him a little brandy and left him collapsed in a chair while I made a most careful examination of the room. A broken tip of lead was lying there also. Not only this, but on the table I found a small ball of black dough or clay, with specks of something which looks like sawdust in it.",
+            "WER": 0.0259
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.31144380569458,
+              "PESQ_NB": 3.803603410720825,
+              "STOI": 0.9373431565414777,
+              "SI_SDR": 19.267572545099267
+            },
+            "tail": {
+              "PESQ_WB": 3.4574050903320312,
+              "PESQ_NB": 3.900047540664673,
+              "STOI": 0.9214077370042625,
+              "SI_SDR": 19.9775841659869
+            },
+            "SI_SDRi": 18.409,
+            "transcript": "At the conclusion of the banquet, which was served at five o'clock, the king entered his cabinet, where his tailors were awaiting him for the purpose of trying on the celebrated costume representing spring, which was the result of so much imagination, and had caused so many efforts of thought to the designers and ornament workers of the court. Ah, very well. \"'Let him come in, then,' said the king, and as if Colbert had been listening at the door for the purpose of keeping himself a quarant with the conversation, he entered as soon as the king had pronounced his name to the two courtiers. Gentlemen, do your coasts, whereupon St. Enyan and Vilaroi took their leave.\" Certainly, sire, but I must have money to do that. What? What do you mean, inquired Louise? He has given them with too much grace not to have others still to give, if they are card, which is the case at the present moment. It is necessary, therefore, that he should comply.\" The king frowned. \"'Does Your Majesty, then, no longer believe the disloyal attempt? Not at all. You are, on the contrary, most agreeable to me. Your Majesty's plan, then, in this affair, is\u2014' \"'You will take them from my private treasure.' The news circulated with the rapidity of lightning. its progress it kindled every variety of coca tree, desire, and wild ambition.",
+            "WER": 0.0517
+          }
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "seconds_cpu": 18.6,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.0521209239959717,
+              "PESQ_NB": 3.6833512783050537,
+              "STOI": 0.9781895015470871,
+              "SI_SDR": 18.73184515659379
+            },
+            "tail": {
+              "PESQ_WB": 3.1525275707244873,
+              "PESQ_NB": 3.733794689178467,
+              "STOI": 0.9797208314596814,
+              "SI_SDR": 20.130510132512743
+            },
+            "SI_SDRi": 19.575,
+            "transcript": "I will endeavor in my statement to avoid such terms as would serve to limit the events to any particular place, or give a clue as to the people concerned. I had always known him to be restless in his manner, but on this particular occasion he was in such a state of uncontrollable agitation that it was clear something very unusual had occurred. My friend's temper had not improved, since he had been deprived of the congenial surroundings of Baker Street. his scrap-books, his chemicals, and his home-land tidiness, he was an uncomfortable man. I had to read it over carefully, as the text must be absolutely correct. I was absent rather more than an hour. The only duplicate which existed so far as I knew was that which belonged to my servant, Bannister, a man who has looked after my room for ten years, and whose honesty is absolutely above suspicion. The moment I looked at my table I was aware that someone had rummaged among my papers. The proof was in three long slips. I had left them all together. The alternative was that someone passing had observed the key in the door, had known that I was out, and had entered to look at the papers. I gave him a little brandy and left him collapsed in a chair while I made a most careful examination of the room. A broken tip of lead was lying there also. Not only this, but on the table I found a small ball of black dough or clay with specks of something which looks like sawdust in it.",
+            "WER": 0.0259
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.359198570251465,
+              "PESQ_NB": 3.8270304203033447,
+              "STOI": 0.937724959761631,
+              "SI_SDR": 19.519203490070776
+            },
+            "tail": {
+              "PESQ_WB": 3.49018931388855,
+              "PESQ_NB": 3.91979718208313,
+              "STOI": 0.9219553890046693,
+              "SI_SDR": 20.07570094637626
+            },
+            "SI_SDRi": 18.661,
+            "transcript": "At the conclusion of the banquet, which was served at five o'clock, the king entered his cabinet, where his tailors were awaiting him for the purpose of trying on the celebrated costume representing spring, which was the result of so much imagination, and had caused so many efforts of thought to the designers and ornament workers of the court. Ah, very well. \"'Let him come in, then,' said the king, and as if Colbert had been listening at the door for the purpose of keeping himself a quarant with the conversation, he entered as soon as the king had pronounced his name to the two courtiers. Gentlemen, do your coasts, whereupon St. Enyan and Vilaroi took their leave.\" \"'Certainly, sire, but I must have money to do that.' \"'What?' \"'What do you mean,' inquired Louise. He has given them with too much grace not to have others still to give, if they are card, which is the case at the present moment. It is necessary, therefore, that he should comply.\" The king frowned. \"'Does Your Majesty, then, no longer believe the disloyal attempt?' \"'Not at all. You are, on the contrary, most agreeable to me. Your Majesty's plan, then, in this affair, is\u2014' \"'\u2014you will take them from my private treasure. The news circulated with the rapidity of lightning. its progress, it kindled every variety of coca tree, desire, and wild ambition.",
+            "WER": 0.0517
+          }
+        },
+        "baseline_v1": {
+          "model": {
+            "name": "Conv-TasNet + Wiener (ClearParty v1)",
+            "variant": "original project checkpoint"
+          },
+          "seconds_cpu": 1.6,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 1.3512163162231445,
+              "PESQ_NB": 2.0247161388397217,
+              "STOI": 0.8530352552618152,
+              "SI_SDR": 7.105564256334982
+            },
+            "tail": {
+              "PESQ_WB": 1.4029767513275146,
+              "PESQ_NB": 2.165153980255127,
+              "STOI": 0.8856190945924984,
+              "SI_SDR": 7.859718406477909
+            },
+            "SI_SDRi": 7.948
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 1.7071406841278076,
+              "PESQ_NB": 2.3693337440490723,
+              "STOI": 0.8702420542696588,
+              "SI_SDR": 9.581242663631699
+            },
+            "tail": {
+              "PESQ_WB": 1.7397130727767944,
+              "PESQ_NB": 2.382563591003418,
+              "STOI": 0.8546674161647059,
+              "SI_SDR": 9.114632489150333
+            },
+            "SI_SDRi": 8.723
+          }
+        }
+      },
+      "reference_text_speaker1": "I WILL ENDEAVOUR IN MY STATEMENT TO AVOID SUCH TERMS AS WOULD SERVE TO LIMIT THE EVENTS TO ANY PARTICULAR PLACE OR GIVE A CLUE AS TO THE PEOPLE CONCERNED I HAD ALWAYS KNOWN HIM TO BE RESTLESS IN HIS MANNER BUT ON THIS PARTICULAR OCCASION HE WAS IN SUCH A STATE OF UNCONTROLLABLE AGITATION THAT IT WAS CLEAR SOMETHING VERY UNUSUAL HAD OCCURRED MY FRIEND'S TEMPER HAD NOT IMPROVED SINCE HE HAD BEEN DEPRIVED OF THE CONGENIAL SURROUNDINGS OF BAKER STREET WITHOUT HIS SCRAPBOOKS HIS CHEMICALS AND HIS HOMELY UNTIDINESS HE WAS AN UNCOMFORTABLE MAN I HAD TO READ IT OVER CAREFULLY AS THE TEXT MUST BE ABSOLUTELY CORRECT I WAS ABSENT RATHER MORE THAN AN HOUR THE ONLY DUPLICATE WHICH EXISTED SO FAR AS I KNEW WAS THAT WHICH BELONGED TO MY SERVANT BANNISTER A MAN WHO HAS LOOKED AFTER MY ROOM FOR TEN YEARS AND WHOSE HONESTY IS ABSOLUTELY ABOVE SUSPICION THE MOMENT I LOOKED AT MY TABLE I WAS AWARE THAT SOMEONE HAD RUMMAGED AMONG MY PAPERS THE PROOF WAS IN THREE LONG SLIPS I HAD LEFT THEM ALL TOGETHER THE ALTERNATIVE WAS THAT SOMEONE PASSING HAD OBSERVED THE KEY IN THE DOOR HAD KNOWN THAT I WAS OUT AND HAD ENTERED TO LOOK AT THE PAPERS I GAVE HIM A LITTLE BRANDY AND LEFT HIM COLLAPSED IN A CHAIR WHILE I MADE A MOST CAREFUL EXAMINATION OF THE ROOM A BROKEN TIP OF LEAD WAS LYING THERE ALSO NOT ONLY THIS BUT ON THE TABLE I FOUND A SMALL BALL OF BLACK DOUGH OR CLAY WITH SPECKS OF SOMETHING WHICH LOOKS LIKE SAWDUST IN IT",
+      "reference_text_speaker2": "AT THE CONCLUSION OF THE BANQUET WHICH WAS SERVED AT FIVE O'CLOCK THE KING ENTERED HIS CABINET WHERE HIS TAILORS WERE AWAITING HIM FOR THE PURPOSE OF TRYING ON THE CELEBRATED COSTUME REPRESENTING SPRING WHICH WAS THE RESULT OF SO MUCH IMAGINATION AND HAD COST SO MANY EFFORTS OF THOUGHT TO THE DESIGNERS AND ORNAMENT WORKERS OF THE COURT AH VERY WELL LET HIM COME IN THEN SAID THE KING AND AS IF COLBERT HAD BEEN LISTENING AT THE DOOR FOR THE PURPOSE OF KEEPING HIMSELF AU COURANT WITH THE CONVERSATION HE ENTERED AS SOON AS THE KING HAD PRONOUNCED HIS NAME TO THE TWO COURTIERS GENTLEMEN TO YOUR POSTS WHEREUPON SAINT AIGNAN AND VILLEROY TOOK THEIR LEAVE CERTAINLY SIRE BUT I MUST HAVE MONEY TO DO THAT WHAT WHAT DO YOU MEAN INQUIRED LOUIS HE HAS GIVEN THEM WITH TOO MUCH GRACE NOT TO HAVE OTHERS STILL TO GIVE IF THEY ARE REQUIRED WHICH IS THE CASE AT THE PRESENT MOMENT IT IS NECESSARY THEREFORE THAT HE SHOULD COMPLY THE KING FROWNED DOES YOUR MAJESTY THEN NO LONGER BELIEVE THE DISLOYAL ATTEMPT NOT AT ALL YOU ARE ON THE CONTRARY MOST AGREEABLE TO ME YOUR MAJESTY'S PLAN THEN IN THIS AFFAIR IS YOU WILL TAKE THEM FROM MY PRIVATE TREASURE THE NEWS CIRCULATED WITH THE RAPIDITY OF LIGHTNING DURING ITS PROGRESS IT KINDLED EVERY VARIETY OF COQUETRY DESIRE AND WILD AMBITION"
+    },
+    "sep_02": {
+      "genders": "M+F",
+      "seconds": 88.2,
+      "systems": {
+        "pretrained": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "seconds_cpu": 18.3,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 2.8006341457366943,
+              "PESQ_NB": 3.7760543823242188,
+              "STOI": 0.9650302310925005,
+              "SI_SDR": 21.23052368499566
+            },
+            "tail": {
+              "PESQ_WB": 2.732013702392578,
+              "PESQ_NB": 3.713787317276001,
+              "STOI": 0.934273098562378,
+              "SI_SDR": 21.033521495448188
+            },
+            "SI_SDRi": 22.884,
+            "transcript": "to fade away like morning beauty from her mortal day. Down by the river of Adana her soft voice is heard, and thus her gentle lamentation falls like morning dew. O life of this our spring! Why fade the lotus of the water? Why fade these children of the spring? Fell is like a watery bow, and like a parting cloud, Like a reflection in a glass, Like shadows in the water, Like dreams of infants, Like a smile upon an infant's face, Like the dove's voice, Like transient day, Like music in the air, Ah! And gentle sleep, the sleep of death, And gently hear the voice of him that walketh In the garden in the evening time. The lily of the valley, breathing in the humble grass, answered the lovely maiden, said, I am a watery weed, and I am very small, and love to dwell in lowly veils. So weak, the gilded butterfly scarce perches on my head, yet I am visited from heaven, and he that smiles on all walks in the valley, and each morn over me spreads his hand, saying, Rejoice thou humble grass, Thou newborn lily flower.",
+            "WER": 0.0612
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.296816110610962,
+              "PESQ_NB": 3.8301475048065186,
+              "STOI": 0.9902237233985602,
+              "SI_SDR": 23.46605652374128
+            },
+            "tail": {
+              "PESQ_WB": 3.358370780944824,
+              "PESQ_NB": 3.8565592765808105,
+              "STOI": 0.9915413363115528,
+              "SI_SDR": 23.761253297788997
+            },
+            "SI_SDRi": 21.777,
+            "transcript": "But already, at a point in economic evolution, far and dating, the emergence of the lady specialised consumption of goods as an evidence of pecuniary strength had begun to work out in a more or less elaborate system. The utility of consumption as an evidence of wealth is to be classed as a derivative of growth. Such consumption as falls through the women is merely incidental to their work. It is a means to their continued labour and not a consumption directed to their own comfort and fullness of life. With a further advance in culture, this taboo may change into simple custom of a more or less rigorous character, but whatever be the theoretical basis of the distinction which is maintained, whether it be a taboo or a larger conventionality, the features of the conventional scheme of consumptions do not change easily. In the nature of things, luxuries and the comforts of life belong to the leisure class. the taboo certain victuals and, more particularly, certain beverages are strictly reserved for the use of the superior class. Drunkenness and the other pathological consequences of the free use of stimulants therefore tend in their turn to become unorific as being a mark at the second remove of the superior status of those who are able to afford the indulgence. It has even happened that the name for certain diseased conditions of the body arising from such an origin has passed into everyday speech as a synonym for noble or gentle.",
+            "WER": 0.0442
+          }
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "seconds_cpu": 18.4,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 2.878197193145752,
+              "PESQ_NB": 3.798731803894043,
+              "STOI": 0.9658293533910538,
+              "SI_SDR": 21.345175562229322
+            },
+            "tail": {
+              "PESQ_WB": 2.8086514472961426,
+              "PESQ_NB": 3.734004259109497,
+              "STOI": 0.9361649110964456,
+              "SI_SDR": 21.144401895245583
+            },
+            "SI_SDRi": 22.998,
+            "transcript": "to fade away like morning beauty from her mortal day. Down by the river of Adana her soft voice is heard, and thus her gentle lamentation falls like morning dew. O life of this our spring! Why fade the lotus of the water? Why fade these children of the spring? Fell is like a watery bow, and like a parting cloud, Like a reflection in a glass, Like shadows in the water, Like dreams of infants, Like a smile upon an infant's face, Like the dove's voice, Like transient day, Like music in the air, Ah, and gentle sleep, The sleep of death, And gently hear the voice of him That walketh in the garden in the evening time. The lily of the valley Breathing in the humble grass answered the lovely maiden, said, I am a watchery weed, and I am very small, and love to dwell in lowly veils. So weak, the gilded butterfly scarce perches on my head, yet I am visited from heaven, and he that smiles on all walks in the valley, and each mourn over me spreads his hand, saying, Rejoice thou humble grass, Thou newborn lily flower.",
+            "WER": 0.0663
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.329179525375366,
+              "PESQ_NB": 3.8368961811065674,
+              "STOI": 0.9903417592357533,
+              "SI_SDR": 23.50194164369027
+            },
+            "tail": {
+              "PESQ_WB": 3.404975652694702,
+              "PESQ_NB": 3.8654074668884277,
+              "STOI": 0.9916510847661031,
+              "SI_SDR": 23.7884640585647
+            },
+            "SI_SDRi": 21.813,
+            "transcript": "But already, at a point in economic evolution far and dating, the emergence of the lady specialised consumption of goods as an evidence of pecuniary strength had begun to work out in a more or less elaborate system. The utility of consumption as an evidence of wealth is to be classed as a derivative growth. Such consumption as falls through the women is merely incidental to their work, it is a means to their continued labour and not a consumption directed to their own comfort and fullness of life. With a further advance in culture, this taboo may change into simple custom of a more or less rigorous character, but whatever be the theoretical basis of the distinction which is maintained, whether it be a taboo or a larger conventionality, the features of the conventional scheme of consumption do not change easily. In the nature of things, luxuries and the comforts of life belong to the leisure class. the taboo certain victuals and, more particularly, certain beverages are strictly reserved for the use of the superior class. Drunkenness and the other pathological consequences of the free use of stimulants therefore tend in their turn to become unorific, as being a mark at the second remove of the superior status of those who are able to afford the indulgence. It has even happened that the name for certain diseased conditions of the body arising from such an origin has passed into everyday speech as a synonym for noble or gentle.",
+            "WER": 0.0361
+          }
+        },
+        "baseline_v1": {
+          "model": {
+            "name": "Conv-TasNet + Wiener (ClearParty v1)",
+            "variant": "original project checkpoint"
+          },
+          "seconds_cpu": 1.5,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 1.5285999774932861,
+              "PESQ_NB": 2.3157451152801514,
+              "STOI": 0.8530476733254132,
+              "SI_SDR": 9.911336984488214
+            },
+            "tail": {
+              "PESQ_WB": 1.4754343032836914,
+              "PESQ_NB": 2.2557289600372314,
+              "STOI": 0.8212733611421655,
+              "SI_SDR": 10.373324285241088
+            },
+            "SI_SDRi": 11.564
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 1.7481194734573364,
+              "PESQ_NB": 2.4975264072418213,
+              "STOI": 0.9362506824487071,
+              "SI_SDR": 11.994064100698163
+            },
+            "tail": {
+              "PESQ_WB": 1.81170654296875,
+              "PESQ_NB": 2.6108880043029785,
+              "STOI": 0.9482810721786963,
+              "SI_SDR": 13.22250937333192
+            },
+            "SI_SDRi": 10.305
+          }
+        }
+      },
+      "reference_text_speaker1": "TO FADE AWAY LIKE MORNING BEAUTY FROM HER MORTAL DAY DOWN BY THE RIVER OF ADONA HER SOFT VOICE IS HEARD AND THUS HER GENTLE LAMENTATION FALLS LIKE MORNING DEW O LIFE OF THIS OUR SPRING WHY FADES THE LOTUS OF THE WATER WHY FADE THESE CHILDREN OF THE SPRING THEL IS LIKE A WATRY BOW AND LIKE A PARTING CLOUD LIKE A REFLECTION IN A GLASS LIKE SHADOWS IN THE WATER LIKE DREAMS OF INFANTS LIKE A SMILE UPON AN INFANTS FACE LIKE THE DOVES VOICE LIKE TRANSIENT DAY LIKE MUSIC IN THE AIR AH AND GENTLE SLEEP THE SLEEP OF DEATH AND GENTLY HEAR THE VOICE OF HIM THAT WALKETH IN THE GARDEN IN THE EVENING TIME THE LILLY OF THE VALLEY BREATHING IN THE HUMBLE GRASS ANSWERD THE LOVELY MAID AND SAID I AM A WATRY WEED AND I AM VERY SMALL AND LOVE TO DWELL IN LOWLY VALES SO WEAK THE GILDED BUTTERFLY SCARCE PERCHES ON MY HEAD YET I AM VISITED FROM HEAVEN AND HE THAT SMILES ON ALL WALKS IN THE VALLEY AND EACH MORN OVER ME SPREADS HIS HAND SAYING REJOICE THOU HUMBLE GRASS THOU NEW BORN LILY FLOWER",
+      "reference_text_speaker2": "BUT ALREADY AT A POINT IN ECONOMIC EVOLUTION FAR ANTEDATING THE EMERGENCE OF THE LADY SPECIALISED CONSUMPTION OF GOODS AS AN EVIDENCE OF PECUNIARY STRENGTH HAD BEGUN TO WORK OUT IN A MORE OR LESS ELABORATE SYSTEM THE UTILITY OF CONSUMPTION AS AN EVIDENCE OF WEALTH IS TO BE CLASSED AS A DERIVATIVE GROWTH SUCH CONSUMPTION AS FALLS TO THE WOMEN IS MERELY INCIDENTAL TO THEIR WORK IT IS A MEANS TO THEIR CONTINUED LABOUR AND NOT A CONSUMPTION DIRECTED TO THEIR OWN COMFORT AND FULNESS OF LIFE WITH A FURTHER ADVANCE IN CULTURE THIS TABU MAY CHANGE INTO SIMPLE CUSTOM OF A MORE OR LESS RIGOROUS CHARACTER BUT WHATEVER BE THE THEORETICAL BASIS OF THE DISTINCTION WHICH IS MAINTAINED WHETHER IT BE A TABU OR A LARGER CONVENTIONALITY THE FEATURES OF THE CONVENTIONAL SCHEME OF CONSUMPTION DO NOT CHANGE EASILY IN THE NATURE OF THINGS LUXURIES AND THE COMFORTS OF LIFE BELONG TO THE LEISURE CLASS UNDER THE TABU CERTAIN VICTUALS AND MORE PARTICULARLY CERTAIN BEVERAGES ARE STRICTLY RESERVED FOR THE USE OF THE SUPERIOR CLASS DRUNKENNESS AND THE OTHER PATHOLOGICAL CONSEQUENCES OF THE FREE USE OF STIMULANTS THEREFORE TEND IN THEIR TURN TO BECOME HONORIFIC AS BEING A MARK AT THE SECOND REMOVE OF THE SUPERIOR STATUS OF THOSE WHO ARE ABLE TO AFFORD THE INDULGENCE IT HAS EVEN HAPPENED THAT THE NAME FOR CERTAIN DISEASED CONDITIONS OF THE BODY ARISING FROM SUCH AN ORIGIN HAS PASSED INTO EVERYDAY SPEECH AS A SYNONYM FOR NOBLE OR GENTLE"
+    },
+    "sep_03": {
+      "genders": "F+M",
+      "seconds": 89.9,
+      "systems": {
+        "pretrained": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "seconds_cpu": 18.6,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.446223735809326,
+              "PESQ_NB": 3.9862253665924072,
+              "STOI": 0.9928264295330648,
+              "SI_SDR": 22.604757817719488
+            },
+            "tail": {
+              "PESQ_WB": 3.2935943603515625,
+              "PESQ_NB": 3.84743070602417,
+              "STOI": 0.9913975455990003,
+              "SI_SDR": 21.594257793887582
+            },
+            "SI_SDRi": 21.281,
+            "transcript": "Kenneth and Beth refrained from telling the other girls or Uncle John of old Will Rogers' visit, but they got Mr. Watson in the library and questioned him closely about the penalty for forging a check. It was a serious crime indeed, Mr. Watson told them, and Tom Gates bade fair to serve a lengthy term in the state's prison as a consequence of his rash act. I can't see it in that light, said the old lawyer. It was a deliberate theft from his employers to protect a girl he loved. But they could not have proven a case against Lucy, if she was innocent, and all their threats of arresting her were probably a mere bluff. He was soft-hearted and impetuous, said Beth, and being in love he didn't stop to count the cost. If the prosecution were withdrawn and the case settled with the victim of the forged check, then the young man would be allowed his freedom, but under the circumstances I doubt if such an arrangement could be made. was 12 miles away but by 10 o'clock they drew up at the county trail. They were received in the little office by a man named Markham who was the jailer. We wish to talk with him, answered Kenneth. Talk! I'm running for representative on the Republican ticket, said Kenneth quietly. Oh say, that's different, observed Markham, altering his demeanor. May we see Gates at once, asked Kenneth. Thank you.",
+            "WER": 0.0289
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.261575698852539,
+              "PESQ_NB": 3.8482158184051514,
+              "STOI": 0.9828166731538909,
+              "SI_SDR": 21.4784848559332
+            },
+            "tail": {
+              "PESQ_WB": 3.609257698059082,
+              "PESQ_NB": 4.017061710357666,
+              "STOI": 0.9915977211551331,
+              "SI_SDR": 22.49833600015894
+            },
+            "SI_SDRi": 22.765,
+            "transcript": "He hoped there would be stew for dinner, turnips and carrots and bruised potatoes and fat mutton pieces to be ladled out in thick, peppered, flour-fat and sauce. Stuff it into you, his belly counseled him. After early nightfall the yellow lamps would light up here and there the squalid quarter of the brothels. Hello, Bertie, any good in your mind? Number ten! Fresh Nellie is waiting on you. Good night, husband!\" The music came nearer and he recalled the words, the words of Shelley's fragment upon the moon wandering companionless, pale for weariness. The dull light fell more faintly upon the page whereon another equation began to unfold itself slowly and to spread abroad its widening tale. A cold, lucid indifference reigned in his soul. The chaos in which his ardour extinguished itself was a cold, indifferent knowledge of himself. At most, by an alms given to a beggar whose blessing he fled from, he might hope wearily to win for himself some measure of actual grace. Well, now, Ennis, I declare you have a head, and so has my stick. On Saturday mornings, when the sodality met in the chapel to recite the little office, This place was a cushioned kneeling desk at the right of the altar from which he led his wing of boys through the responses.",
+            "WER": 0.0271
+          }
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "seconds_cpu": 18.7,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.511324882507324,
+              "PESQ_NB": 4.00055456161499,
+              "STOI": 0.993119776786618,
+              "SI_SDR": 22.910828684012653
+            },
+            "tail": {
+              "PESQ_WB": 3.358266830444336,
+              "PESQ_NB": 3.8850793838500977,
+              "STOI": 0.9915827668803672,
+              "SI_SDR": 21.803754488099823
+            },
+            "SI_SDRi": 21.587,
+            "transcript": "Kenneth and Beth refrained from telling the other girls or Uncle John of old Will Rogers' visit, but they got Mr. Watson in the library and questioned him closely about the penalty for forging a check. It was a serious crime indeed, Mr. Watson told them, and Tom Gates bade fair to serve a lengthy term in the state's prison as a consequence of his rash act. I can't see it in that light, said the old lawyer. It was a deliberate theft from his employers to protect a girl he loved. But they could not have proven a case against Lucy if she was innocent, and all their threats of arresting her were probably a mere bluff. He was soft-hearted and impetuous, said Beth, and being in love he didn't stop to count the cost. If the prosecution were withdrawn and the case settled with the victim of the forged check, then the young man would be allowed his freedom, but under the circumstances I doubt if such an arrangement could be made. was 12 miles away but by 10 o'clock they drew up at the county trail. They were received in the little office by a man named Markham who was the jailer. We wish to talk with him, answered Kenneth. Talk! I'm running for representative on the Republican ticket, said Kenneth quietly. Oh say, that's different, observed Markham, altering his demeanor. May we see Gates at once, asked Kenneth. Thank you.",
+            "WER": 0.0289
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.3019461631774902,
+              "PESQ_NB": 3.8668081760406494,
+              "STOI": 0.9832802198945498,
+              "SI_SDR": 21.631719491249033
+            },
+            "tail": {
+              "PESQ_WB": 3.6271631717681885,
+              "PESQ_NB": 4.026202201843262,
+              "STOI": 0.9916659662277688,
+              "SI_SDR": 22.620447457938194
+            },
+            "SI_SDRi": 22.918,
+            "transcript": "He hoped there would be stew for dinner, turnips and carrots and bruised potatoes, and fat mutton pieces to be ladled out in thick, peppered, flour-fat and sauce. Stuff it into you, his belly counseled him. After early nightfall the yellow lamps would light up here and there the squalid quarter of the brothels. Hello, Bertie, any good in your mind? Number ten! Fresh Nellie is waiting on you. Good night, husband!\" The music came nearer and he recalled the words, the words of Shelley's fragment upon the moon wandering companionless, pale for weariness. The dull light fell more faintly upon the page whereon another equation began to unfold itself slowly and to spread abroad its widening tale. A cold, lucid indifference reigned in his soul. The chaos in which his ardour extinguished itself was a cold, indifferent knowledge of himself. At most, by an alms given to a beggar whose blessing he fled from, he might hope wearily to win for himself some measure of actual grace. Well, now, Ennis, I declare you have a head, and so has my stick. On Saturday mornings, when the sodality met in the chapel to recite the little office, This place was a cushioned kneeling desk at the right of the altar from which he led his wing of boys through the responses.",
+            "WER": 0.0271
+          }
+        },
+        "baseline_v1": {
+          "model": {
+            "name": "Conv-TasNet + Wiener (ClearParty v1)",
+            "variant": "original project checkpoint"
+          },
+          "seconds_cpu": 1.5,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 1.7543048858642578,
+              "PESQ_NB": 2.7679708003997803,
+              "STOI": 0.9401004292631486,
+              "SI_SDR": 10.031979719052886
+            },
+            "tail": {
+              "PESQ_WB": 1.601982831954956,
+              "PESQ_NB": 2.606170177459717,
+              "STOI": 0.9381287699459551,
+              "SI_SDR": 7.327043251741552
+            },
+            "SI_SDRi": 8.709
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 1.7237030267715454,
+              "PESQ_NB": 2.2897982597351074,
+              "STOI": 0.8826946631118322,
+              "SI_SDR": 9.88289035054719
+            },
+            "tail": {
+              "PESQ_WB": 1.6213130950927734,
+              "PESQ_NB": 2.215503215789795,
+              "STOI": 0.8629666826817676,
+              "SI_SDR": 8.632467794219469
+            },
+            "SI_SDRi": 11.169
+          }
+        }
+      },
+      "reference_text_speaker1": "KENNETH AND BETH REFRAINED FROM TELLING THE OTHER GIRLS OR UNCLE JOHN OF OLD WILL ROGERS'S VISIT BUT THEY GOT MISTER WATSON IN THE LIBRARY AND QUESTIONED HIM CLOSELY ABOUT THE PENALTY FOR FORGING A CHECK IT WAS A SERIOUS CRIME INDEED MISTER WATSON TOLD THEM AND TOM GATES BADE FAIR TO SERVE A LENGTHY TERM IN STATE'S PRISON AS A CONSEQUENCE OF HIS RASH ACT I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER IT WAS A DELIBERATE THEFT FROM HIS EMPLOYERS TO PROTECT A GIRL HE LOVED BUT THEY COULD NOT HAVE PROVEN A CASE AGAINST LUCY IF SHE WAS INNOCENT AND ALL THEIR THREATS OF ARRESTING HER WERE PROBABLY MERE BLUFF HE WAS SOFT HEARTED AND IMPETUOUS SAID BETH AND BEING IN LOVE HE DIDN'T STOP TO COUNT THE COST IF THE PROSECUTION WERE WITHDRAWN AND THE CASE SETTLED WITH THE VICTIM OF THE FORGED CHECK THEN THE YOUNG MAN WOULD BE ALLOWED HIS FREEDOM BUT UNDER THE CIRCUMSTANCES I DOUBT IF SUCH AN ARRANGEMENT COULD BE MADE FAIRVIEW WAS TWELVE MILES AWAY BUT BY TEN O'CLOCK THEY DREW UP AT THE COUNTY JAIL THEY WERE RECEIVED IN THE LITTLE OFFICE BY A MAN NAMED MARKHAM WHO WAS THE JAILER WE WISH TO TALK WITH HIM ANSWERED KENNETH TALK I'M RUNNING FOR REPRESENTATIVE ON THE REPUBLICAN TICKET SAID KENNETH QUIETLY OH SAY THAT'S DIFFERENT OBSERVED MARKHAM ALTERING HIS DEMEANOR MAY WE SEE GATES AT ONCE ASKED KENNETH",
+      "reference_text_speaker2": "HE HOPED THERE WOULD BE STEW FOR DINNER TURNIPS AND CARROTS AND BRUISED POTATOES AND FAT MUTTON PIECES TO BE LADLED OUT IN THICK PEPPERED FLOUR FATTENED SAUCE STUFF IT INTO YOU HIS BELLY COUNSELLED HIM AFTER EARLY NIGHTFALL THE YELLOW LAMPS WOULD LIGHT UP HERE AND THERE THE SQUALID QUARTER OF THE BROTHELS HELLO BERTIE ANY GOOD IN YOUR MIND NUMBER TEN FRESH NELLY IS WAITING ON YOU GOOD NIGHT HUSBAND THE MUSIC CAME NEARER AND HE RECALLED THE WORDS THE WORDS OF SHELLEY'S FRAGMENT UPON THE MOON WANDERING COMPANIONLESS PALE FOR WEARINESS THE DULL LIGHT FELL MORE FAINTLY UPON THE PAGE WHEREON ANOTHER EQUATION BEGAN TO UNFOLD ITSELF SLOWLY AND TO SPREAD ABROAD ITS WIDENING TAIL A COLD LUCID INDIFFERENCE REIGNED IN HIS SOUL THE CHAOS IN WHICH HIS ARDOUR EXTINGUISHED ITSELF WAS A COLD INDIFFERENT KNOWLEDGE OF HIMSELF AT MOST BY AN ALMS GIVEN TO A BEGGAR WHOSE BLESSING HE FLED FROM HE MIGHT HOPE WEARILY TO WIN FOR HIMSELF SOME MEASURE OF ACTUAL GRACE WELL NOW ENNIS I DECLARE YOU HAVE A HEAD AND SO HAS MY STICK ON SATURDAY MORNINGS WHEN THE SODALITY MET IN THE CHAPEL TO RECITE THE LITTLE OFFICE HIS PLACE WAS A CUSHIONED KNEELING DESK AT THE RIGHT OF THE ALTAR FROM WHICH HE LED HIS WING OF BOYS THROUGH THE RESPONSES"
+    },
+    "sep_04": {
+      "genders": "F+F",
+      "seconds": 85.4,
+      "systems": {
+        "pretrained": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "seconds_cpu": 17.6,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.287022829055786,
+              "PESQ_NB": 3.908494472503662,
+              "STOI": 0.9744707813759838,
+              "SI_SDR": 23.608491188795718
+            },
+            "tail": {
+              "PESQ_WB": 3.371168613433838,
+              "PESQ_NB": 3.9440717697143555,
+              "STOI": 0.9809172041422208,
+              "SI_SDR": 24.16425716098511
+            },
+            "SI_SDRi": 25.258,
+            "transcript": "It engenders a whole world, la pegre, for which red theft, and a hell, la pegren, for which red hunger. Thus, idleness is the mother. She has a son, theft, and a daughter, hunger. What is slang? We have never understood this sort of objections. Slang is odious. Slang makes one shudder. Who denies that? Of course it does. When it is a question of probing a wound, a gulf, a society, since when has it been considered wrong to go too far, to go to the bottom? We have always thought that it was sometimes a courageous act, and, at least, a simple and useful deed, worthy of the sympathetic attention which duty accepted in fulfilled merits. Why should one not explore everything and study everything? Why should one halt on the way? Nothing is more lugubrious than the contemplation thus in its nudity, in the broad light of thought, of the horrible swarming of slang.",
+            "WER": 0.0437
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.8779449462890625,
+              "PESQ_NB": 4.145706653594971,
+              "STOI": 0.9968190820175616,
+              "SI_SDR": 24.06531207658543
+            },
+            "tail": {
+              "PESQ_WB": 3.902311325073242,
+              "PESQ_NB": 4.16794490814209,
+              "STOI": 0.9964757543411268,
+              "SI_SDR": 25.752146426333006
+            },
+            "SI_SDRi": 22.441,
+            "transcript": "Also, a popular contrivance whereby love-making may be suspended but not stopped during the picnic season. Hoorang! The tiresome product of a tireless tongue, anger, pain, painful to hear, hay fever, a heart treble caused by falling in love with a grass widow, heaven, a good place to be raised to. Hedge. A fence. Heredity. The cause of all our faults. Horse sense. A degree of wisdom that keeps one from betting on the races. Hose. Man's excuse for wetting the walk. Hotel. A place where a guest often gives up good dollars for poor quarters. House-cleaning. cleaning. A domestic upheaval that makes it easy for the government to enlist all the soldiers it needs. Husband. The next thing to a wife. Hussey, woman, and bond. Tie. Tied to a woman. Hippocrite. A horse dealer.",
+            "WER": 0.0593
+          }
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "seconds_cpu": 17.7,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.3459408283233643,
+              "PESQ_NB": 3.934751272201538,
+              "STOI": 0.9748737807718472,
+              "SI_SDR": 23.784962845009513
+            },
+            "tail": {
+              "PESQ_WB": 3.427370309829712,
+              "PESQ_NB": 3.959493398666382,
+              "STOI": 0.981266502406314,
+              "SI_SDR": 24.216678006618775
+            },
+            "SI_SDRi": 25.435,
+            "transcript": "It engenders a whole world, la pegre, for which red theft, and a hell, la pegren, for which red hunger. Thus, idleness is the mother. She has a son, theft, and a daughter, hunger. What is slang? We have never understood this sort of objections. Slang is odious, slang makes one shudder. Who denies that? Of course it does. When it is a question of probing a wound, a gulf, a society, since when has it been considered wrong to go too far, to go to the bottom? We have always thought that it was sometimes a courageous act, and, at least, a simple and useful deed, worthy of the sympathetic attention which duty accepted in fulfilled merits. Why should one not explore everything and study everything? Why should one halt on the way? Nothing is more lugubrious than the contemplation thus in its nudity, in the broad light of thought, of the horrible swarming of slang.",
+            "WER": 0.0437
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.8827688694000244,
+              "PESQ_NB": 4.136916160583496,
+              "STOI": 0.9969029780988848,
+              "SI_SDR": 24.236385421826615
+            },
+            "tail": {
+              "PESQ_WB": 3.899920701980591,
+              "PESQ_NB": 4.160308361053467,
+              "STOI": 0.9965843605904249,
+              "SI_SDR": 25.83806970721545
+            },
+            "SI_SDRi": 22.612,
+            "transcript": "Also, a popular contrivance whereby love-making may be suspended, but not stopped during the picnic season. Hoorang! The tiresome product of a tireless tongue, anger, pain, painful to hear, hay fever, a heart treble caused by falling in love with a grass widow, heaven, a good place to be raised to. Hedge. A fence. Heredity. The cause of all our faults. Horse sense. A degree of wisdom that keeps one from betting on the races. Hose. Man's excuse for wetting the walk. Hotel. A place where a guest often gives up good dollars for poor quarters. House-cleaning. A domestic upheaval that makes it easy for the government to enlist all the soldiers it needs. Husband. The next thing to a wife. Hussey. Woman. And bon. Tie. Tied. To a woman. Hippocrite. A horse dealer!",
+            "WER": 0.0593
+          }
+        },
+        "baseline_v1": {
+          "model": {
+            "name": "Conv-TasNet + Wiener (ClearParty v1)",
+            "variant": "original project checkpoint"
+          },
+          "seconds_cpu": 1.4,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 2.0340349674224854,
+              "PESQ_NB": 2.9006125926971436,
+              "STOI": 0.8952757633656906,
+              "SI_SDR": 13.813058703421962
+            },
+            "tail": {
+              "PESQ_WB": 2.083575963973999,
+              "PESQ_NB": 3.020933151245117,
+              "STOI": 0.9058507990657556,
+              "SI_SDR": 13.803484060230113
+            },
+            "SI_SDRi": 15.463
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 2.4683220386505127,
+              "PESQ_NB": 3.3713138103485107,
+              "STOI": 0.9728823308243671,
+              "SI_SDR": 12.58124738509262
+            },
+            "tail": {
+              "PESQ_WB": 2.389456272125244,
+              "PESQ_NB": 3.2786355018615723,
+              "STOI": 0.9668715022203412,
+              "SI_SDR": 12.050810780739686
+            },
+            "SI_SDRi": 10.957
+          }
+        }
+      },
+      "reference_text_speaker1": "CHAPTER ONE ORIGIN IT ENGENDERS A WHOLE WORLD LA PEGRE FOR WHICH READ THEFT AND A HELL LA PEGRENNE FOR WHICH READ HUNGER THUS IDLENESS IS THE MOTHER SHE HAS A SON THEFT AND A DAUGHTER HUNGER WHAT IS SLANG WE HAVE NEVER UNDERSTOOD THIS SORT OF OBJECTIONS SLANG IS ODIOUS SLANG MAKES ONE SHUDDER WHO DENIES THAT OF COURSE IT DOES WHEN IT IS A QUESTION OF PROBING A WOUND A GULF A SOCIETY SINCE WHEN HAS IT BEEN CONSIDERED WRONG TO GO TOO FAR TO GO TO THE BOTTOM WE HAVE ALWAYS THOUGHT THAT IT WAS SOMETIMES A COURAGEOUS ACT AND AT LEAST A SIMPLE AND USEFUL DEED WORTHY OF THE SYMPATHETIC ATTENTION WHICH DUTY ACCEPTED AND FULFILLED MERITS WHY SHOULD ONE NOT EXPLORE EVERYTHING AND STUDY EVERYTHING WHY SHOULD ONE HALT ON THE WAY NOTHING IS MORE LUGUBRIOUS THAN THE CONTEMPLATION THUS IN ITS NUDITY IN THE BROAD LIGHT OF THOUGHT OF THE HORRIBLE SWARMING OF SLANG",
+      "reference_text_speaker2": "ALSO A POPULAR CONTRIVANCE WHEREBY LOVE MAKING MAY BE SUSPENDED BUT NOT STOPPED DURING THE PICNIC SEASON HARANGUE THE TIRESOME PRODUCT OF A TIRELESS TONGUE ANGOR PAIN PAINFUL TO HEAR HAY FEVER A HEART TROUBLE CAUSED BY FALLING IN LOVE WITH A GRASS WIDOW HEAVEN A GOOD PLACE TO BE RAISED TO HEDGE A FENCE HEREDITY THE CAUSE OF ALL OUR FAULTS HORSE SENSE A DEGREE OF WISDOM THAT KEEPS ONE FROM BETTING ON THE RACES HOSE MAN'S EXCUSE FOR WETTING THE WALK HOTEL A PLACE WHERE A GUEST OFTEN GIVES UP GOOD DOLLARS FOR POOR QUARTERS HOUSECLEANING A DOMESTIC UPHEAVAL THAT MAKES IT EASY FOR THE GOVERNMENT TO ENLIST ALL THE SOLDIERS IT NEEDS HUSBAND THE NEXT THING TO A WIFE HUSSY WOMAN AND BOND TIE TIED TO A WOMAN HYPOCRITE A HORSE DEALER"
+    },
+    "sep_05": {
+      "genders": "M+M",
+      "seconds": 90.7,
+      "systems": {
+        "pretrained": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "pretrained (zero-shot)"
+          },
+          "seconds_cpu": 18.8,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.5562078952789307,
+              "PESQ_NB": 3.922278881072998,
+              "STOI": 0.9875367762050211,
+              "SI_SDR": 23.78200492197194
+            },
+            "tail": {
+              "PESQ_WB": 3.5711817741394043,
+              "PESQ_NB": 3.931060791015625,
+              "STOI": 0.9906083663691619,
+              "SI_SDR": 23.440836093032914
+            },
+            "SI_SDRi": 22.072,
+            "transcript": "The Paris plant, like that at the Crystal Palace, was a temporary exhibit. The London plant was less temporary, but not permanent, supplying, before it was torn out, no fewer than three thousand lamps in hotels, churches, stores, and dwellings in the vicinity of Holburn Bayada. There, Messier's Johnson and Hammer put into practice many of the ideas now standard in the art, and secured much useful data for the work in New York, of which the story has just been told. The dynamo-electric machine, though small, was robust, for under all the varying speeds of water-power, and the vicissitudes of the plant to which it belonged, it continued in active use until 1899, seventeen years. Going to his insistence on low-pressure, direct current for use in densely populated districts as the only safe and truly universal, profitable way of delivering electrical energy to the consumers, Edison has been frequently spoken of as an opponent of the alternating current. Why, if we erect a station at the Falls, it is a great economy to get it up to the city? There seems no good reason for believing that it will change.",
+            "WER": 0.0204
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.5334057807922363,
+              "PESQ_NB": 3.888497829437256,
+              "STOI": 0.9858493440116154,
+              "SI_SDR": 22.10830552322704
+            },
+            "tail": {
+              "PESQ_WB": 3.703200101852417,
+              "PESQ_NB": 3.93599271774292,
+              "STOI": 0.9856559886782985,
+              "SI_SDR": 22.5632870277192
+            },
+            "SI_SDRi": 23.691,
+            "transcript": "the bogus legislature numbered 36 members. This was at the March election, 1855. That summer's immigration, however, being mainly from the free states, greatly changed the relative strengths of the two parties. For general service, therefore, requiring no special effort, the numerical strength of the factions was about equal, while on extraordinary occasions the two thousand border ruffian reserve lying a little farther back from the state line could at any time easily turn the scale. The free state men had only their convictions, their intelligence, their courage, and the moral support of the North. The conspiracy had its secret combination, the territorial officials, the legislature, the bogus laws, the courts, the militia officers, the president, and the armies. This was a formable array of advantages. Slavery was playing with loaded dice. Coming by way of the Missouri River towns, he fell first among border roughing and companionship and influences, and perhaps having his inclinations already molded by his Washington instructions, his early impressions were decidedly adverse to the Free State cause. His reception speech at Westport, in which he maintained the legality of the legislature and his determination to enforce their laws, delighted his pro-slavery auditors.",
+            "WER": 0.03
+          }
+        },
+        "finetuned": {
+          "model": {
+            "name": "MossFormer2_SS_16K",
+            "variant": "fine-tuned (LoRA r=8, in-sample)"
+          },
+          "seconds_cpu": 18.8,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 3.571446657180786,
+              "PESQ_NB": 3.931791305541992,
+              "STOI": 0.987789996610241,
+              "SI_SDR": 23.86821648759426
+            },
+            "tail": {
+              "PESQ_WB": 3.5835413932800293,
+              "PESQ_NB": 3.9286880493164062,
+              "STOI": 0.9907965382576577,
+              "SI_SDR": 23.505752417916355
+            },
+            "SI_SDRi": 22.158,
+            "transcript": "The Paris plant, like that at the Crystal Palace, was a temporary exhibit. The London plant was less temporary, but not permanent, supplying, before it was torn out, no fewer than three thousand lamps in hotels, churches, stores, and dwellings in the vicinity of Holburn Bayada. There, Messier's Johnson and Hammer put into practice many of the ideas now standard in the art, and secured much useful data for the work in New York, of which the story has just been told. The dynamo-electric machine, though small, was robust, for under all the varying speeds of water-power, and the vicissitudes of the plant to which it belonged, it continued in active use until 1899, seventeen years. Going to his insistence on low pressure, direct current for use in densely populated districts as the only safe and truly universal, profitable way of delivering electrical energy to the consumers, Edison has been frequently spoken of as an opponent of the alternating current. Why, if we erect a station at the Falls, it is a great economy to get it up to the city? There seems no good reason for believing that it will change.",
+            "WER": 0.0204
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 3.5631890296936035,
+              "PESQ_NB": 3.901102304458618,
+              "STOI": 0.9860651317614535,
+              "SI_SDR": 22.200477556299884
+            },
+            "tail": {
+              "PESQ_WB": 3.7232189178466797,
+              "PESQ_NB": 3.9485654830932617,
+              "STOI": 0.9858806870835142,
+              "SI_SDR": 22.625721261779525
+            },
+            "SI_SDRi": 23.783,
+            "transcript": "the bogus legislature numbered 36 members. This was at the March election, 1855. That summer's immigration, however, being mainly from the free states, greatly changed the relative strengths of the two parties. For general service, therefore, requiring no special effort, the numerical strength of the factions was about equal, While on extraordinary occasions the two thousand border ruffian reserve lying a little farther back from the state line could at any time easily turn the scale. The free state men had only their convictions, their intelligence, their courage, and the moral support of the North. The conspiracy had its secret combination, the territorial officials, the legislature, the bogus laws, the courts, the militia officers, the president, and the armies. This was a formable array of advantages. Slavery was playing with loaded dice. Coming by way of the Missouri River towns, he fell first among border roughing and companionship and influences, and perhaps having his inclinations already molded by his Washington instructions, his early impressions were decidedly adverse to the free state cause. His reception speech at Westport, in which he maintained the legality of the legislature, and his determination to enforce their laws, delighted his pro-slavery auditors.",
+            "WER": 0.03
+          }
+        },
+        "baseline_v1": {
+          "model": {
+            "name": "Conv-TasNet + Wiener (ClearParty v1)",
+            "variant": "original project checkpoint"
+          },
+          "seconds_cpu": 1.5,
+          "speaker1": {
+            "full": {
+              "PESQ_WB": 1.9499726295471191,
+              "PESQ_NB": 2.6607279777526855,
+              "STOI": 0.9336989568713918,
+              "SI_SDR": 12.090390530304695
+            },
+            "tail": {
+              "PESQ_WB": 1.9376846551895142,
+              "PESQ_NB": 2.619108200073242,
+              "STOI": 0.9393225937036892,
+              "SI_SDR": 11.468759018112099
+            },
+            "SI_SDRi": 10.381
+          },
+          "speaker2": {
+            "full": {
+              "PESQ_WB": 1.999082088470459,
+              "PESQ_NB": 2.8506064414978027,
+              "STOI": 0.9131596004452107,
+              "SI_SDR": 10.419826318844699
+            },
+            "tail": {
+              "PESQ_WB": 2.0878052711486816,
+              "PESQ_NB": 2.952868938446045,
+              "STOI": 0.9137032656704898,
+              "SI_SDR": 10.640497787766702
+            },
+            "SI_SDRi": 12.002
+          }
+        }
+      },
+      "reference_text_speaker1": "THE PARIS PLANT LIKE THAT AT THE CRYSTAL PALACE WAS A TEMPORARY EXHIBIT THE LONDON PLANT WAS LESS TEMPORARY BUT NOT PERMANENT SUPPLYING BEFORE IT WAS TORN OUT NO FEWER THAN THREE THOUSAND LAMPS IN HOTELS CHURCHES STORES AND DWELLINGS IN THE VICINITY OF HOLBORN VIADUCT THERE MESSRS JOHNSON AND HAMMER PUT INTO PRACTICE MANY OF THE IDEAS NOW STANDARD IN THE ART AND SECURED MUCH USEFUL DATA FOR THE WORK IN NEW YORK OF WHICH THE STORY HAS JUST BEEN TOLD THE DYNAMO ELECTRIC MACHINE THOUGH SMALL WAS ROBUST FOR UNDER ALL THE VARYING SPEEDS OF WATER POWER AND THE VICISSITUDES OF THE PLANT TO WHICH IT BELONGED IT CONTINUED IN ACTIVE USE UNTIL EIGHTEEN NINETY NINE SEVENTEEN YEARS OWING TO HIS INSISTENCE ON LOW PRESSURE DIRECT CURRENT FOR USE IN DENSELY POPULATED DISTRICTS AS THE ONLY SAFE AND TRULY UNIVERSAL PROFITABLE WAY OF DELIVERING ELECTRICAL ENERGY TO THE CONSUMERS EDISON HAS BEEN FREQUENTLY SPOKEN OF AS AN OPPONENT OF THE ALTERNATING CURRENT WHY IF WE ERECT A STATION AT THE FALLS IT IS A GREAT ECONOMY TO GET IT UP TO THE CITY THERE SEEMS NO GOOD REASON FOR BELIEVING THAT IT WILL CHANGE",
+      "reference_text_speaker2": "THE BOGUS LEGISLATURE NUMBERED THIRTY SIX MEMBERS THIS WAS AT THE MARCH ELECTION EIGHTEEN FIFTY FIVE THAT SUMMER'S EMIGRATION HOWEVER BEING MAINLY FROM THE FREE STATES GREATLY CHANGED THE RELATIVE STRENGTH OF THE TWO PARTIES FOR GENERAL SERVICE THEREFORE REQUIRING NO SPECIAL EFFORT THE NUMERICAL STRENGTH OF THE FACTIONS WAS ABOUT EQUAL WHILE ON EXTRAORDINARY OCCASIONS THE TWO THOUSAND BORDER RUFFIAN RESERVE LYING A LITTLE FARTHER BACK FROM THE STATE LINE COULD AT ANY TIME EASILY TURN THE SCALE THE FREE STATE MEN HAD ONLY THEIR CONVICTIONS THEIR INTELLIGENCE THEIR COURAGE AND THE MORAL SUPPORT OF THE NORTH THE CONSPIRACY HAD ITS SECRET COMBINATION THE TERRITORIAL OFFICIALS THE LEGISLATURE THE BOGUS LAWS THE COURTS THE MILITIA OFFICERS THE PRESIDENT AND THE ARMY THIS WAS A FORMIDABLE ARRAY OF ADVANTAGES SLAVERY WAS PLAYING WITH LOADED DICE COMING BY WAY OF THE MISSOURI RIVER TOWNS HE FELL FIRST AMONG BORDER RUFFIAN COMPANIONSHIP AND INFLUENCES AND PERHAPS HAVING HIS INCLINATIONS ALREADY MOLDED BY HIS WASHINGTON INSTRUCTIONS HIS EARLY IMPRESSIONS WERE DECIDEDLY ADVERSE TO THE FREE STATE CAUSE HIS RECEPTION SPEECH AT WESTPORT IN WHICH HE MAINTAINED THE LEGALITY OF THE LEGISLATURE AND HIS DETERMINATION TO ENFORCE THEIR LAWS DELIGHTED HIS PRO SLAVERY AUDITORS"
+    }
+  },
+  "runs": [
+    {
+      "mode": "full",
+      "model": "both",
+      "device": "cuda",
+      "time": "2026-12-07 16:20",
+      "wall_s": 933.1,
+      "pesq_available": true,
+      "cpu_threads": 8
+    }
+  ],
+  "errors": []
+}

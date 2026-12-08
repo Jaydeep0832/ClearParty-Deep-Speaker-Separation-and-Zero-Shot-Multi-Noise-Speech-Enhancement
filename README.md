@@ -11,6 +11,27 @@
 
 ---
 
+## 🚀 v3 – LoRA fine-tuned SOTA models, evaluation and CPU demo (this branch)
+
+| Folder | Contents |
+|---|---|
+| `docs/LITERATURE_REVIEW.md` | literature review of separation / enhancement networks (verified references) |
+| `evaluation/` | audit of the v1 project with measured metrics (`EVALUATION_REPORT.md`) |
+| `finetune/` | LoRA fine-tuning of MossFormer2-SS-16K and MossFormerGAN-SE-16K, results in `finetune/README.md`, adapters in `finetune/checkpoints/` |
+| `demo/` | CPU presentation demo: one-click `run_demo.bat`, 10 test files, pre-computed outputs and HTML report |
+
+Measured on unseen speakers / held-out noise:
+
+| Task | v1 (Conv-TasNet) | Pretrained | **v3 fine-tuned** |
+|---|---|---|---|
+| Separation – SI-SDRi / PESQ-WB / STOI | 9.4 dB / 1.71 / 0.885 | 19.9 dB / 3.08 / 0.971 | **20.4 dB / 3.24 / 0.972** |
+| Enhancement, VoiceBank-DEMAND – PESQ-WB / PESQ-NB / STOI | 1.32 / 1.70 / 0.789 | 3.35 / 3.96 / 0.957 | **3.40 / 4.03 / 0.958** |
+| Enhancement, 3–4 simultaneous noises – PESQ-WB / STOI | 1.21 / 0.750 | 2.77 / 0.950 | **2.87 / 0.951** |
+
+The v1 figures in the tables below were not reproduced by this evaluation (see `evaluation/EVALUATION_REPORT.md`).
+
+---
+
 ## 🎯 Problems This Project Solves
 
 In everyday acoustic environments, human speech is rarely captured in isolation. ClearParty addresses **three fundamental acoustic challenges** using a single monaural microphone ($1 \text{ sensor} \ll N \text{ sources}$):
@@ -87,21 +108,21 @@ Evaluated across **14,269 LibriSpeech pairs** (Speaker Separation) and **25 Mult
 
 ---
 
-## ⚡ Quickstart & Interactive Console Launch
+## ⚡ Quickstart
 
-The entire interactive research suite is packaged into a single, self-contained HTML console that runs natively in any browser with **zero dependencies**:
-
-| Mode | Command / Action | Description |
+| Mode | Command | Description |
 |---|---|---|
-| **💻 Standalone Offline Run** | Double-click `index.html` | Opens instantly in Chrome, Edge, Firefox, or Safari with audio playback, live oscilloscope, and viva drill. |
-| **🌐 Local HTTP Server** | `python -m http.server 8000` | Serves the console at `http://localhost:8000` with streaming playback for all 75 benchmark audio files. |
+| **Offline console** | open `index.html` (or `python -m http.server 8000`) | Audio lab, 25-test benchmark matrix, viva guide. No install. |
+| **React UI + FastAPI (recommended)** | `./run_react_app.sh [port]` (default 7860) | Upload/record audio; auto-routes to separation or enhancement; optional diarized Whisper transcript. GPU if available. |
+| **Streamlit app** | `./run_app.sh` (Linux) / `run_app.bat` (Windows) | Alternative UI on port 8501. |
+| **CLI – long audio (~5 min)** | `python long_audio_engine.py <wav>` | Overlap-add chunked separation / enhancement. |
+| **CLI – transcription** | `python transcribe_engine.py` | Whisper ASR + `.srt` for separated speakers. |
 
 ```bash
-# Optional: Clone and run locally
 git clone https://github.com/Jaydeep0832/ClearParty-Deep-Speaker-Separation-and-Zero-Shot-Multi-Noise-Speech-Enhancement.git
 cd ClearParty-Deep-Speaker-Separation-and-Zero-Shot-Multi-Noise-Speech-Enhancement
-python -m http.server 8000
-# Open http://localhost:8000 in your browser
+pip install -r requirements.txt
+./run_react_app.sh
 ```
 
 ---
@@ -109,18 +130,27 @@ python -m http.server 8000
 ## 📂 Repository Structure
 
 ```text
-ClearParty-Deep-Speaker-Separation-and-Zero-Shot-Multi-Noise-Speech-Enhancement/
-├── index.html                                   # Master standalone interactive web console
-├── cocktail_party_problem_walkthrough.html      # Self-contained presentation walkthrough
-├── README.md                                    # Project documentation & visual summary
-├── audio/                                       # Ingested benchmark audio assets
-│   ├── tests/                                   # 75 benchmark audio files (25 clean, 25 mixtures, 25 SOTA)
-│   └── separation/                              # 9 separation samples (mixtures, clean, raw, Wiener restored)
-├── speaker_separation/                          # Track 1: Blind Speaker Separation
-│   ├── docs/                                    # Spectrogram comparisons & evaluation plots
-│   ├── models/                                  # Conv-TasNet PyTorch architecture
-│   └── samples/                                 # 2-speaker audio samples
-└── speech_enhancement/                          # Track 2: Multi-Noise Speech Enhancement
-    ├── results/                                 # Mel-spectrograms & 25-test benchmark data
-    └── samples/                                 # Multi-noise audio samples
+.
+├── api_server.py              # FastAPI backend (primary app): /api/process, /api/samples, /api/system-status
+├── frontend/dist/index.html   # React single-file UI served by api_server.py
+├── webapp.py                  # Streamlit alternative UI
+├── task_classifier.py         # Routes input to SEPARATION or ENHANCEMENT
+├── long_audio_engine.py       # Chunked overlap-add engine for long recordings
+├── transcribe_engine.py       # Whisper ASR + diarized SRT
+├── train_separation_gpu.py    # Fine-tune Conv-TasNet (uPIT) on GPU  -> checkpoints_gpu_v2/ (git-ignored)
+├── train_enhancement_gpu.py   # Fine-tune Conv-TasNet denoiser on GPU
+├── evaluate_gpu.py            # SI-SDR evaluation on bundled samples
+├── run_react_app.sh · run_app.sh · run_app.bat   # Launchers
+├── index.html                 # Standalone offline console
+├── speaker_separation/        # Track 1: src/ (model, train, eval), checkpoints/, samples/, docs/, notebooks/
+├── speech_enhancement/        # Track 2: src/ (baseline denoiser), checkpoints/, samples/, results/ (25-test benchmarks), docs/, notebooks/
+├── audio/conversational_3min/ # 3-min two-speaker benchmark with ground-truth SRT
+├── docs/                      # GPU development & replication guide
+├── report/                    # Final report (.docx), LaTeX technical report, figures
+└── tools/                     # One-off generators (hard-coded Windows paths; provenance only)
 ```
+
+Benchmark audio (25 clean / mixture / enhanced triplets) lives in
+`speech_enhancement/results/25_tests_mossformer_enhancement/audio/`; separation samples in
+`speaker_separation/samples/`. Track 2's headline model (MossFormerGAN_SE_16K) is the pretrained
+ClearerVoice-Studio checkpoint used zero-shot; the Conv-TasNet denoiser is the trained baseline.
